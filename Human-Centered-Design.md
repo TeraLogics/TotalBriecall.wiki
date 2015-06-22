@@ -2,7 +2,7 @@
 
 (will use notes from design planning discussion)
 
-## Idetaion "Mockups"
+## Ideation "Mockups"
 
 Invision
 
