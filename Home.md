@@ -28,7 +28,7 @@
 
 ### Architecture
 
-[Development Design](https://github.com/TeraLogics/TotalBriecall/wiki/System-Design)
+[Development Design](https://github.com/TeraLogics/TotalBriecall/wiki/Design)
 
 [Development and Design Process] (https://github.com/TeraLogics/TotalBriecall/wiki/Development-and-Design-Process)
 
