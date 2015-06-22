@@ -52,6 +52,8 @@ _Note: Feel free to add any additional add-ons. We will cover this in more depth
 
 1. Ensure that the 'master' branch is selected, then click the 'Deploy Branch' button
 
+![Enabling GitHub and Deploying](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/heroku-github.gif)
+
 ## Enabling CI ([Continuous Integration](https://travis-ci.org/TeraLogics/TotalBriecall))
 
 1. Click on 'Personal Apps' in the left hand menu
@@ -65,3 +67,5 @@ _Note: Feel free to add any additional add-ons. We will cover this in more depth
 1. Select the 'master' branch
 
 1. Select the 'Wait for CI to pass before deploy' check box, then click the 'Enable Automatic Deploys' button
+
+![Enabling Continuous Integration](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/heroku-ci.gif)
