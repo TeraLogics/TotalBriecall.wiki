@@ -12,7 +12,7 @@ This table indicates in what version each of these deprecated settings will be r
 
 ------
 
-The remainder of this document contains each configuration setting, grouped into sections the nodes in its full dotted path. 
+The remainder of this document contains each configuration setting. 
 
 # *Environment Variables*
 * `NODE_ENV` - The environment. (**default** = ``"production"``)
