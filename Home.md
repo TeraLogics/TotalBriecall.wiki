@@ -1,11 +1,58 @@
-Welcome to the TotalBriecall wiki!
+# Welcome to the TotalBriecall wiki!
 
-[System Design](https://github.com/TeraLogics/TotalBriecall/wiki/System-Design)
+## Our Team
+
+[Agile Delivery Team](https://github.com/TeraLogics/TotalBriecall/wiki/agile-delivery-team)
+
+[Target Customers](https://github.com/TeraLogics/TotalBriecall/wiki/target-customers)
+
+## Design
+
+### Human-Centered Approach
+
+[Human-Centered Design](https://github.com/TeraLogics/TotalBriecall/wiki/human-centered-design)
+
+[Usability Testing](https://github.com/TeraLogics/TotalBriecall/wiki/usability-testing)
+
+[Frontend Design Evolution](https://github.com/TeraLogics/TotalBriecall/wiki/frontend-design-evolution)
+
+### Technical Solution
+
+[Design Style Guide](https://github.com/TeraLogics/TotalBriecall/wiki/style-guide)
+
+[Frontend Technologies](https://github.com/TeraLogics/TotalBriecall/wiki/front-end-technologies)
+
+[Responsive Design](https://github.com/TeraLogics/TotalBriecall/wiki/responsive-design)
+
+## Development
+
+### Architecture
+
+[Development Design](https://github.com/TeraLogics/TotalBriecall/wiki/System-Design)
+
+[Development and Design Process] (https://github.com/TeraLogics/TotalBriecall/wiki/Development-and-Design-Process)
+
+[Backend Design Evolution](https://github.com/TeraLogics/TotalBriecall/wiki/backend-design-evolution)
+
+### Technical Solution
+
+[Platform as a Service](https://github.com/TeraLogics/TotalBriecall/wiki/Platform-as-a-Service)
+
+[Backend Technologies](https://github.com/TeraLogics/TotalBriecall/wiki/back-end-technologies)
+
+[Continuous Integration Testing](https://github.com/TeraLogics/TotalBriecall/wiki/continuous-integration)
 
 [Configuration Management](https://github.com/TeraLogics/TotalBriecall/wiki/Configuration-Management)
 
 [Continuous Monitoring](https://github.com/TeraLogics/TotalBriecall/wiki/Continuous-Monitoring)
 
+
+## Installation
+
 [Installation Instructions](https://github.com/TeraLogics/TotalBriecall/wiki/Installation-Instructions)
 
-[Development and Design Process Evidence] (https://github.com/TeraLogics/TotalBriecall/wiki/Development-and-Design-Process-Evidence)
+## Prototype
+
+[Prototype](http://total-briecall.herokuapp.com/)
+
+## License
