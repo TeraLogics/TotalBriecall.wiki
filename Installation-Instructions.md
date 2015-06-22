@@ -11,6 +11,8 @@ _Note: If you do not have a Heroku account, then select the Sign up option at th
 
 ## Create your application
 
+_Note: You will need an active credit card associated with the account to save add-ons to the application. To do this, select the drop down in the top left and select "Manage Account." Select "Billing" and choose to add a credit card.  Once you've added a credit card, proceed with steps 1-7 above_
+
 1. Click on 'Personal Apps' in the left hand menu
 
 1. Click the '+' button on the top right of the page
@@ -24,7 +26,6 @@ _Note: If you do not have a Heroku account, then select the Sign up option at th
 1. Select the 'MongoLab' add-on from the list (Free add-on)
 
 1. Click Save  
-_Note: You will need an active credit card associated with the account to save the add-on. To do this, select the drop down in the top left and select "Manage Account." Select "Billing" and choose to add a credit card.  Once you've added a credit card, repeat steps 1-7 above_
 
 ![Create App](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/heroku-create.gif)
 
