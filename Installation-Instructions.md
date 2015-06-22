@@ -7,8 +7,7 @@
 1. Enter your 'Email address' and 'Password'  
 _Note: If you do not have a Heroku account, then select the Sign up option at the bottom and fill in the required fields_
 
-1. Click the 'Log In' button
-
+1. Click the 'Log In' button   
 _Note: You will need an active credit card associated with your account to save add-ons to the application. To do this, click your user name from the top of the left menu and select "Manage Account." On the page that loads, select "Billing" and follow the steps to add a credit card.  No charges to your card will result from this process. The card is required simply to proceed._
 
 ## Create your application
@@ -41,7 +40,8 @@ _Note: Feel free to add any additional add-ons. We will cover this in more depth
 
 1. Click the 'Deploy' menu link at the top
 
-1. Select 'GitHub - Connect to GitHub' from the options (_Note: If you do not have a GitHub account, select 'Sign up' from the top right hand side of the page that loads. Once complete with the sign up, navigate back to the Heroku 'Deploy' page and select 'Connect to GitHub' option._)
+1. Select 'GitHub - Connect to GitHub' from the options   
+_Note: If you do not have a GitHub account, select 'Sign up' from the top right hand side of the page that loads. Once complete with the sign up, navigate back to the Heroku 'Deploy' page and select 'Connect to GitHub' option._
 
 1. Click on the 'Connect to GitHub' button
 
