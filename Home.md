@@ -16,7 +16,7 @@
 
 [Usability Testing](https://github.com/TeraLogics/TotalBriecall/wiki/usability-testing)
 
-[Frontend Design Evolution](https://github.com/TeraLogics/TotalBriecall/wiki/frontend-design-evolution)
+[Frontend Design Evolution](https://github.com/TeraLogics/TotalBriecall/wiki/Front-End-Design-Evolution)
 
 ### Technical Solution
 
