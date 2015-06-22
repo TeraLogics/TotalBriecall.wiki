@@ -11,8 +11,6 @@ _Note: If you do not have a Heroku account, then select the Sign up option at th
 
 ## Create your application
 
-_Note: You will need an active credit card associated with the account to save add-ons to the application. To do this, select the drop down in the top left and select "Manage Account." Select "Billing" and choose to add a credit card.  Once you've added a credit card, proceed with steps 1-7 below_
-
 1. Click on 'Personal Apps' in the left hand menu
 
 1. Click the '+' button on the top right of the page
@@ -24,6 +22,7 @@ _Note: You will need an active credit card associated with the account to save a
 1. Select the '+ Find more add-ons' button, and type 'mongo' in the search box
 
 1. Select the 'MongoLab' add-on from the list (Free add-on)
+_Note: You will need an active credit card associated with the account to save add-ons to the application. To do this, select the drop down in the top left and select "Manage Account." Select "Billing" and choose to add a credit card.  Once you've added a credit card, proceed with steps 1-6 above_
 
 1. Click Save  
 
