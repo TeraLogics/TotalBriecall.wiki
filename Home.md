@@ -1,6 +1,6 @@
 Welcome to the TotalBriecall wiki!
 
-[System Design](https://github.com/TeraLogics/TotalBriecall/wiki/System-Design)
+[Design](https://github.com/TeraLogics/TotalBriecall/wiki/Design)
 
 [Configuration Management](https://github.com/TeraLogics/TotalBriecall/wiki/Configuration-Management)
 
