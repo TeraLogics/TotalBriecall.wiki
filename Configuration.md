@@ -12,6 +12,18 @@ This table indicates in what version each of these deprecated settings will be r
 
 ------
 
+# *Configuration Settings*
+
+* `NODE_ENV` - The environment. (**default** = ``"production"``)
+
+* `MONGOLAB_URI` - The url to the mongo DB instance.
+
+* `PORT` - The port to listen on. (**default** = `5000`)
+
+* `SECRET` - The secret to use for encryption. (**default** = `foobarbaz`)
+
+* `SESSIONLENGTH` - The session length in milliseconds. (**default** = `3600000`)
+
 # Editing the configuration
 
 1. Click on 'Personal Apps' in the left hand menu
@@ -29,10 +41,3 @@ This table indicates in what version each of these deprecated settings will be r
 1. Add/modify configuration variables per the configuration
 
 ![Config](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/heroku-config.gif)
-
-# *Environment Variables*
-* `NODE_ENV` - The environment. (**default** = ``"production"``)
-* `MONGOLAB_URI` - The url to the mongo DB instance.
-* `PORT` - The port to listen on. (**default** = `5000`)
-* `SECRET` - The secret to use for encryption. (**default** = `foobarbaz`)
-* `SESSIONLENGTH` - The session length in milliseconds. (**default** = `3600000`)
