@@ -41,17 +41,15 @@ TeraLogics uses a variety of tools to streamline our Agile delivery process. The
   - Centralizes communication into one place, making it easier for staff to search, find and act on
   - Creates open or private channels for projects, groups and topics for the team to share, reducing lost or split communication 
   - Reduces dependency on emails
-  - Connects via API to key services/tools in our development process (e.g. Google Apps, Trello, GitLab, Zendesk), creating a central location for viewing updates and status 
-
-### [Zendesk] (http://support.teralogics.com)  
- - Overview
-  - Primary client management tool to track and manage product support requests and responses post delivery 
-   - Provides knowledge based articles and training guides for users
-   - Stores external documentation for system patches, including:
-     - Release notes
-     - Risk Summary 
-
- - Benefits
-  - Improves customer support satisfaction. Customers know exactly where to go for support information and how to submit support requests
-  - Aids in capturing and tracking support requests to ensure client needs are met
-  - Generates historical record of client requests to help identify trends or allow support personnel see resolutions for prior issues
+  - Connects via API to key services/tools in our development process (e.g. Google Apps, Trello, GitHub, TravisCI), creating a central location for viewing updates and status
+   
+### [Invision] (https://http://www.invisionapp.com//)
+ - Overview 
+  - Rapid prototyping tool for User Interfaces
+   - Create interactive UI mockups for multiple screen sizes simultaneously
+   - Collect user feedback directly on mockups with threaded discussions
+ 
+ - Benefits 
+  - Save time by testing designs without writing code
+  - Users are immersed in the design by using their own devices
+  - Gathers pinpoint feedback about UI features
