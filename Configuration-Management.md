@@ -14,6 +14,6 @@ Configuration variables can either be set via the interface or via the Heroku To
 
 ![UI](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/heroku-config.gif)
 
-#### CLI
+#### Heroku Toolbelt CLI
 
 `heroku config:set MY_KEY1=MYVALUE_A MY_KEY2=MYVALUE_B`
