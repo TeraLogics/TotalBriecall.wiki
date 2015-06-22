@@ -18,7 +18,7 @@
 
 1. Click Resources
 
-1. Select the '+' button, and type 'mongodb' in the search box
+1. Select the '+ Find more add-ons' button, and type 'mongo' in the search box
 
 1. Select the 'MongoLab' add-on from the list
 
