@@ -28,6 +28,6 @@ Test users will interact with the application and complete the following high-le
 
 After completing the scenarios, test users will provide feedback on their experience by answering the questions below.
 
+ 1. What did you like about the application? 
  1. Could you find what you were looking for?
- 1. Was there something missing you were expecting to see?
- 1. If you could change one thing on the site, whether it is major or minor, what would it be?
+ 1. If you could change one thing on the application, whether it is major or minor, what would it be? 
