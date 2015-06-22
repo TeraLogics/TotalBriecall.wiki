@@ -28,4 +28,4 @@ The application consist of two main views, the recalls view, and the details vie
 
 # Process Flow
 
-![](https://github.com/TeraLogics/TotalBriecall/blob/development/docs/Process%20Flow.png)
+![](https://github.com/TeraLogics/TotalBriecall/blob/master/docs/Process%20Flow.png)
