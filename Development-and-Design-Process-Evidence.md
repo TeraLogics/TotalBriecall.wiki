@@ -8,9 +8,9 @@
 [Sprint Planning Meeting](https://drive.google.com/a/teralogics.com/file/d/0BxSWsDE9pqTnOHp3a1dsblVkVm8/view?usp=sharing)
 
 ##Solution Design
-[User Design Review Meeting (1st Iteration)](https://drive.google.com/a/teralogics.com/file/d/0BxSWsDE9pqTnaXRsazF5TENpeFV4TnFrYUp3ZlpLMjRiRmxZ/view?usp=sharing) 
+[User Design Review Meeting #1](https://drive.google.com/a/teralogics.com/file/d/0BxSWsDE9pqTnaXRsazF5TENpeFV4TnFrYUp3ZlpLMjRiRmxZ/view?usp=sharing) 
 
-[User Design Review Meeting (1st Iteration)](https://drive.google.com/a/teralogics.com/file/d/0BxSWsDE9pqTnMVJ1aFBqdGFKVmI0bExYRjlqMzZkTGlNaXVJ/view?usp=sharing)
+[User Design Review Meeting #2](https://drive.google.com/a/teralogics.com/file/d/0BxSWsDE9pqTnMVJ1aFBqdGFKVmI0bExYRjlqMzZkTGlNaXVJ/view?usp=sharing)
 
 [UI Mockups](https://drive.google.com/a/teralogics.com/file/d/0BxSWsDE9pqTnUDlUY1JGcVJxNzQ/view?usp=sharing) 
 
