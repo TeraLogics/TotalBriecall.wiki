@@ -22,7 +22,7 @@ Test users will interact with the application and complete the following high-le
 
  1. Identify at least 1 active product recalls impacting your state or a nearby state 
  1. Find product information details for the recall, including description, ingredients, severity and manufacturer 
- 1. Share 1 product recall information on Facebook
+ 1. Share product recall information on Facebook
 
 ###Post Testing Questions
 
