@@ -4,7 +4,7 @@ This document is designed to show the system design, software design, UI design,
 # System Design
 The design is based around the MVC (Model-View-Controller) design pattern, and utilizes several new technologies in order to fulfill the pattern. The Model is comprised of both database data and API data, the View is dynamically rendered server-side and client templates, and the Controllers are where the data is merged, mangled, and transformed.
 
-![](https://github.com/TeraLogics/TotalBriecall/blob/master/docs/MVC%20Design.png)
+![Design](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/MVC%20Design.png)
 
 ## Technologies
 **MongoDB**: Backend Storage for user comments and session storage.
@@ -28,4 +28,4 @@ The application consist of two main views, the recalls view, and the details vie
 
 # Process Flow
 
-![](https://github.com/TeraLogics/TotalBriecall/blob/master/docs/Process%20Flow.png)
+![Process Flow](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/Process%20Flow.png)
