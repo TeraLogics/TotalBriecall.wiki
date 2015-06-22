@@ -1,5 +1,18 @@
 ## Agile Development Tools and Benefits  
-TeraLogics uses a variety of tools to streamline our Agile delivery process. The section below provides an overview of the tool and details the benefits to both our team and users.
+
+Our agile development process ensures delivered results meet client objectives through continuous user engagement, analytics and feedback. Each sprint cycle focuses on the most important requirements first. Each sprint cycle incrementally plans, designs, builds, tests and deploys prioritized capabilities. Requirements serve as the foundation of our efforts, but user engagement through demos, feedback sessions and metrics clarify how to implement the requirements and refine the success criteria for user stories. As requirements and solutions iteratively evolve through collaboration and incremental delivery, we remain flexible, scalable and adaptable to user needs. 
+
+Primary goals/objectives for using the Agile development framework at TeraLogics:
+
+- Deliver highest business values early on in the project
+- Promote customer satisfaction
+- Provide customer driven approach
+- Focus on speed of delivery
+- Provide openness and visibility to customers/internal stakeholders
+- Remove impediments in a prioritized and systematic manner
+- Improve employee satisfaction by empowering employees and by promoting self-management, team communication, learning, and value-building
+
+To achieve these goals, we user a variety of agile management tools (shown below) to help streamline delivery.
 
 ### [Trello] (https://trello.com)
  - Overview
