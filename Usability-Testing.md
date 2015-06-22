@@ -12,13 +12,22 @@ The Total BrieCall usability test objectives are to enable users to:
  - Find product information for recalls, including description, ingredients, severity and manufacturer 
  - Share product recall information via Facebook
 
-##Testing Scenarios
+##Testing Structure
 
-Test users will complete the following high-level scenarios and provide response to the questions below.
+###Participants
 
- 1. Identify active product recalls impacting your state or a nearby state 
+Test users are listed on the [User Feedback Group] (https://github.com/TeraLogics/TotalBriecall/wiki/User-Feedback-Group) wiki page.
+
+###Scenarios
+
+Test users will complete the following high-level scenarios and provide responses to the questions below.
+
+ 1. Identify at least 1 active product recalls impacting your state or a nearby state 
  1. Find product information details for the recall, including description, ingredients, severity and manufacturer 
- 1. Share product recall information on Facebook
+ 1. Share 1 product recall information on Facebook
 
 ###Post Testing Questions
 
+ 1. Could you find what you were looking for?
+ 1. Was there something missing you were expecting to see?
+ 1. If you could change one thing on the site, whether it is major or minor, what would it be?
