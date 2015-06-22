@@ -1,6 +1,6 @@
 # Step by step deployment instructions for [Heroku](http://www.heroku.com):
 
-## Login
+## Login / Create Account
 
 1. Open a browser and navigate to [Heroku](https://id.heroku.com/login)
 
@@ -9,9 +9,11 @@ _Note: If you do not have a Heroku account, then select the Sign up option at th
 
 1. Click the 'Log In' button
 
+_Note: You will need an active credit card associated with your account to save add-ons to the application. To do this, click your user name from the top of the left menu and select "Manage Account." On the page that loads, select "Billing" and follow the steps to add a credit card.  No charges to your card will result from this process. The card is required simply to proceed._
+
 ## Create your application
 
-1. Click on 'Personal Apps' in the left hand menu
+1. From the daskboard view, click on 'Personal Apps' in the left hand menu
 
 1. Click the '+' button on the top right of the page
 
@@ -19,15 +21,13 @@ _Note: If you do not have a Heroku account, then select the Sign up option at th
 
 1. Click Resources
 
-1. Select the '+ Find more add-ons' button, and type 'mongo' in the search box
+1. Click the '+ next to the "Find more add-ons" to expand a search option. Type 'mongo' in the search box
 
-1. Select the 'MongoLab' add-on from the list (Free add-on)
+1. Select the 'MongoLab' add-on from the list 
 
 1. Click Save  
 
 _Note: Be sure to go to the edit the [configuration](https://github.com/TeraLogics/TotalBriecall/wiki/Configuration)_
-
-_Note: You will need an active credit card associated with the account to save add-ons to the application. To do this, select the drop down in the top left and select "Manage Account." Select "Billing" and choose to add a credit card.  Once you've added a credit card, proceed with steps 1-7 above_
 
 ![Create App](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/heroku-create.gif)
 
@@ -35,21 +35,21 @@ _Note: Feel free to add any additional add-ons. We will cover this in more depth
 
 ## Attach your app to [GitHub](https://github.com/TeraLogics/TotalBriecall/)
 
-1. Click on 'Personal Apps' in the left hand menu
+1. From the daskboard view, click on 'Personal Apps' in the left hand menu
 
 1. Click on your application (ex 'total-briecall-example')
 
 1. Click the 'Deploy' menu link at the top
 
-1. Select 'GitHub - Connect to GitHub' from the options
+1. Select 'GitHub - Connect to GitHub' from the options (_Note: If you do not have a GitHub account, select 'Sign up' from the top right hand side of the page that loads. Once complete with the sign up, navigate back to the Heroku 'Deploy' page and select 'Connect to GitHub' option._)
 
 1. Click on the 'Connect to GitHub' button
 
 1. Select the organization 'TeraLogics'
 
-1. Type 'TotalBriecall' in the textbox and click 'Search'
+1. Type 'TotalBriecall' in the search box and click 'Search'
 
-1. 'TeraLogics/TotalBriecall' should show up
+1. Click the 'TeraLogics/TotalBriecall' option
 
 1. Click the 'Connect' button
 
