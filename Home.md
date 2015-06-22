@@ -4,7 +4,7 @@
 
 [Agile Delivery Team](https://github.com/TeraLogics/TotalBriecall/wiki/agile-delivery-team)
 
-[Target Customers](https://github.com/TeraLogics/TotalBriecall/wiki/user-feedback-group)
+[User Feedback Group](https://github.com/TeraLogics/TotalBriecall/wiki/user-feedback-group)
 
 [Our Tools](https://github.com/TeraLogics/TotalBriecall/wiki/tools)
 
