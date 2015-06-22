@@ -11,7 +11,7 @@ _Note: If you do not have a Heroku account, then select the Sign up option at th
 
 ## Create your application
 
-_Note: You will need an active credit card associated with the account to save add-ons to the application. To do this, select the drop down in the top left and select "Manage Account." Select "Billing" and choose to add a credit card.  Once you've added a credit card, proceed with steps 1-7 below
+_Note: You will need an active credit card associated with the account to save add-ons to the application. To do this, select the drop down in the top left and select "Manage Account." Select "Billing" and choose to add a credit card.  Once you've added a credit card, proceed with steps 1-7 below_
 
 1. Click on 'Personal Apps' in the left hand menu
 
