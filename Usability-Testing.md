@@ -16,7 +16,7 @@ The Total BrieCall usability test objectives are to enable users to:
 
 Test users will complete the following high-level scenarios and provide response to the questions below.
 
- 1. Identify active product recalls impacting their area 
+ 1. Identify active product recalls impacting your state or a nearby state 
  1. Find product information details for the recall, including description, ingredients, severity and manufacturer 
  1. Share product recall information on Facebook
 
