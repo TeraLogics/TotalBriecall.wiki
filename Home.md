@@ -40,7 +40,7 @@
 
 [Platform as a Service](https://github.com/TeraLogics/TotalBriecall/wiki/Platform-as-a-Service)
 
-[Backend Technologies](https://github.com/TeraLogics/TotalBriecall/wiki/Back-End-Technologies)
+[Backend Technologies](https://github.com/TeraLogics/TotalBriecall/wiki/Backend-Technologies)
 
 [Continuous Integration Testing](https://github.com/TeraLogics/TotalBriecall/wiki/Continuous-Integration)
 
