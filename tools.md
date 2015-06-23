@@ -1,4 +1,4 @@
-## Agile Development Process & Tools 
+## Agile Development Process & Tools a
 
 Our agile development process ensures delivered results meet client objectives through continuous user engagement, analytics and feedback. Each sprint cycle focuses on the most important requirements first. Each sprint cycle incrementally plans, designs, builds, tests and deploys prioritized capabilities. Requirements serve as the foundation of our efforts, but user engagement through demos, feedback sessions and metrics clarify how to implement the requirements and refine the success criteria for user stories. As requirements and solutions iteratively evolve through collaboration and incremental delivery, we remain flexible, scalable and adaptable to user needs. 
 
