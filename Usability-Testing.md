@@ -1,6 +1,7 @@
 #Usability Testing
 
 ##Purpose
+
 This wiki describes the plan for conducting usability testing during the development of the Total BrieCall prototype application. The goal of usability testing is to identify potential design concerns and improve the efficiency, productivity, and overall user satisfaction of the application.
 
 The test users' responsibilities will be to attempt to complete a set of scenarios presented to them in as efficient and timely a manner as possible, and to provide feedback regarding the usability and acceptability of the user interface.  Test users are directed to provide honest opinions regarding the usability of the application through post-session questionnaires and feedback sessions.
@@ -36,13 +37,13 @@ After completing the scenarios, test users provide feedback on their experience 
 
 ## Pre-Development User Feedback
 
-The Agile team worked directly with end user to conduct interviews and elicit requirements. Development of user stories occured after completion of the interviews. These stories were opened and tracked using our Trello backlog (as shown below). Interviews revealed that end users were primarily looking for an application that could quickly identify product recalls and associated recall details, as well as share this information with friends and family. 
+The Agile team worked directly with end users to conduct interviews and elicit requirements. Development of user stories occurred after completion of the interviews. These stories were opened and tracked using our Trello backlog (as shown below). Interviews revealed that end users were primarily looking for an application that could quickly identify product recalls and associated recall details in their local areas, as well as share this information with friends and family. 
 
 ![Pre-Development User Feedback](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/User Feedback.png)
 
 ## Mockup User Feedback
 
-After review of the user stories, the team worked to develop mockups of the prototype application. The team used an application called InVision to load and conduct user feedback sessions (as shown below). User entered their feedback directly into the InVision application which helped the team manage and execute on their needs. 
+After review of the user stories, the team worked to develop mockups of the prototype application. The team used an application called InVision to load and conduct user feedback sessions (as shown below). Users entered their feedback directly in to InVision, which helped the team manage and execute on their needs. 
 
 Users offered various inputs on the look and feel of the application as well as other potential functionality the team could include.
 
@@ -50,9 +51,7 @@ Users offered various inputs on the look and feel of the application as well as 
 
 ## Initial Prototype User Feedback
 
-Initial round of usability testing conducted with the end users prior to the end of the first iteration as detailed above.
-
-Team captured the following feedback items from end users in Trello (as shown from the screenshot below).  This information was prioritized and planned for the second sprint iteration.
+Team conducted an initial round of usability testing with end users prior to the end of the first sprint iteration. Team captured the following feedback items from end users in Trello (as shown from the screenshot below).  This information was prioritized and planned for the second sprint iteration.
 
 What did users like?
 - UI is very clean; colors are subtle
