@@ -1,4 +1,4 @@
-## [Apidoc.js](http://apidocjs.com/ )_(Open Source)_
+## [Apidoc.js](http://apidocjs.com/ ) _(Open Source)_
 
 Apidoc.js is an API documentation framework that uses JSDoc standards to dynamically generate API documentation. We use this as a bost build step to dynamically generate API documentation.
 
