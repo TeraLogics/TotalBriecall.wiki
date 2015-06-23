@@ -58,7 +58,9 @@ It generates a file (`.lconv`) that is a global format for coverage results and 
 
 Much like [Travis CI](https://travis-ci.org/), [Coveralls](https://coveralls.io/) is an externally hosted code coverage tool that also integrates very well with open and private [GitHub](https://github.com) projects. It is not open source, but is open for public use. We use this tool not because it is necessary, but because it provides additional functionality to the coverage reports that [IstanbulJS](https://gotwarlost.github.io/istanbul/) provides.
 
-[Coveralls](https://coveralls.io/) provides a better web visualization of our coverage statistics, coverage history, and the ability to look at multiple repository branches for coverage (if reported). It also provides overall coverage statistics for the entire project.
+[Coveralls](https://coveralls.io/) provides a better web visualization of our coverage statistics, coverage history, and the ability to look at multiple repository branches for coverage (if reported). It provides overall coverage statistics for the entire project, and generates a badge image that shows our final code coverage for the project. This is tagged directly at the top of the [README.md](https://github.com/TeraLogics/TotalBriecall/blob/master/README.md)
+
+[![Coverage Status](https://coveralls.io/repos/TeraLogics/TotalBriecall/badge.svg?branch=master)](https://coveralls.io/r/TeraLogics/TotalBriecall?branch=master)
 
 This is the second to last last part of our CI build process.  As long as all of our tests pass, and [IstanbulJS](https://gotwarlost.github.io/istanbul/) completes successfully, the results are posted to [Coveralls](https://coveralls.io/).
 
