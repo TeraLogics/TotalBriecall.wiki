@@ -40,6 +40,12 @@ Express is a minimal and flexible Node.js web application framework that provide
 
 http://expressjs.com/
 
+## [Heroku](https://www.heroku.com/)
+
+Heroku is a leading PaaS solution allowing customers to focus on application development, not the infrastructure behind it. We use this as our PaaS solution. We chose it because of the many integration is has with other tools such as GitHub and Travis CI.
+
+https://www.heroku.com/
+
 ## [Mocha](http://mochajs.org/) _(Open Source)_
 
 Mocha is a feature-rich JavaScript test framework running on node.js and the browser, making asynchronous testing simple. We use this is a core of our unit testing framework.
