@@ -79,4 +79,6 @@ This is the second to last last part of our CI build process.  As long as all of
 
 **_Since this is a public repository, the results are also public and available at: https://david-dm.org/TeraLogics/TotalBriecall_**
 
-[David](https://david-dm.org/) is a dependency manager. It allows our team to visually identify when NodeJS package dependencies are out of date. We use this as an informational point in order to keep up to date with the latest feature/security releases for the dependencies we use.
+[David](https://david-dm.org/) is a dependency manager. It allows our team to visually identify when NodeJS package dependencies are out of date. We use this as an informational point in order to keep up to date with the latest feature/security releases for the dependencies we use. This is tagged directly at the top of the [README.md](https://github.com/TeraLogics/TotalBriecall/blob/master/README.md)
+
+[![Dependency Status](https://david-dm.org/TeraLogics/TotalBriecall.svg)](https://david-dm.org/TeraLogics/TotalBriecall)
