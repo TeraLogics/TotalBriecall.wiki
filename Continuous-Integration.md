@@ -44,23 +44,39 @@ It also generates a badge image that shows whether or not the build is passing o
 
 ## Code Coverage
 
-### [IstanbulJS](https://gotwarlost.github.io/istanbul/)
+### [Istanbul](https://gotwarlost.github.io/istanbul/)
 
-[IstanbulJS](https://gotwarlost.github.io/istanbul/) is an open-source code coverage utility that works hand-in-hand with [Mocha](http://mochajs.org/) to generate code coverage based on unit tests.
+[Istanbul](https://gotwarlost.github.io/istanbul/) is an open-source code coverage utility that works hand-in-hand with [Mocha](http://mochajs.org/) to generate code coverage based on unit tests.
 
-![IstanbulJS Results](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/CoverageSummary.png)
+![Istanbul Results](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/CoverageSummary.png)
 
-It generates a file (`.lconv`) that is a global format for coverage results and can be imported into many different tools for analysis. [IstanbulJS](https://gotwarlost.github.io/istanbul/) can also generate an HTML report, but we use the `.lconv` file and submit it to [Coveralls](https://coveralls.io/) because their interface is public, is easier to use, and provides additional functionality.
+It generates a file (`.lconv`) that is a global format for coverage results and can be imported into many different tools for analysis. [Istanbul](https://gotwarlost.github.io/istanbul/) can also generate an HTML report, but we use the `.lconv` file and submit it to [Coveralls](https://coveralls.io/) because their interface is public, is easier to use, and provides additional functionality.
 
 ### [Coveralls](https://coveralls.io/)
 
 **_Since this is a public repository, the results are also public and available at: https://coveralls.io/r/TeraLogics/TotalBriecall_**
 
-Much like [Travis CI](https://travis-ci.org/), [Coveralls](https://coveralls.io/) is an externally hosted code coverage tool that also integrates very well with open and private [GitHub](https://github.com) projects. It is not open source, but is open for public use. We use this tool not because it is necessary, but because it provides additional functionality to the coverage reports that [IstanbulJS](https://gotwarlost.github.io/istanbul/) provides.
+Much like [Travis CI](https://travis-ci.org/), [Coveralls](https://coveralls.io/) is an externally hosted code coverage tool that also integrates very well with open and private [GitHub](https://github.com) projects. It is not open source, but is open for public use. We use this tool not because it is necessary, but because it provides additional functionality to the coverage reports that [Istanbul](https://gotwarlost.github.io/istanbul/) provides.
 
 [Coveralls](https://coveralls.io/) provides a better web visualization of our coverage statistics, coverage history, and the ability to look at multiple repository branches for coverage (if reported). It provides overall coverage statistics for the entire project, and generates a badge image that shows our final code coverage for the project. This is tagged directly at the top of the [README.md](https://github.com/TeraLogics/TotalBriecall/blob/master/README.md)
 
 [![Coverage Status](https://coveralls.io/repos/TeraLogics/TotalBriecall/badge.svg?branch=master)](https://coveralls.io/r/TeraLogics/TotalBriecall?branch=master)
 
-This is the second to last last part of our CI build process.  As long as all of our tests pass, and [IstanbulJS](https://gotwarlost.github.io/istanbul/) completes successfully, the results are posted to [Coveralls](https://coveralls.io/).
+This is the second to last last part of our CI build process.  As long as all of our tests pass, and [Istanbul](https://gotwarlost.github.io/istanbul/) completes successfully, the results are posted to [Coveralls](https://coveralls.io/).
 
+### [Code Climate](https://codeclimate.com/)
+
+**_Since this is a public repository, the results are also public and available at: https://codeclimate.com/github/TeraLogics/TotalBriecall_**
+
+
+[Code Climate](https://codeclimate.com/) is another add-on utility, which is not open source but is available for public use, that we use to generate a score of the overall health of the code. It takes into consideration the code coverage, language style, security issues, and overall quality of the code. It identifies known pitfalls in languages and security, and provides visibility into the places in the code base that contain potential issues. It also points out places where code is duplicated, could be simplified, is syntactically incorrect, or is just plain wrong. It tracks these items over time and creates a quality score for them on a file by file basis. This is tagged directly at the top of the [README.md](https://github.com/TeraLogics/TotalBriecall/blob/master/README.md)
+
+[![Code Climate](https://codeclimate.com/github/TeraLogics/TotalBriecall/badges/gpa.svg)](https://codeclimate.com/github/TeraLogics/TotalBriecall)
+
+## Dependency Management
+
+### [David](https://david-dm.org/)
+
+**_Since this is a public repository, the results are also public and available at: https://david-dm.org/TeraLogics/TotalBriecall_**
+
+[David](https://david-dm.org/) is a dependency manager. It allows our team to visually identify when NodeJS package dependencies are out of date. We use this as an informational point in order to keep up to date with the latest feature/security releases for the dependencies we use.
