@@ -1,4 +1,4 @@
 ## Code Review Process
 
-<Code Climate, review master merge>
+Code Climate, review master merge
 
