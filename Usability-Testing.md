@@ -28,7 +28,7 @@ Go to the dev instance of the TotalBrieCall application and complete the scenari
 
 ###Post Testing Questions
 
-After completing the scenarios, test users will provide feedback on their experience by answering the questions below.
+After completing the scenarios, test users provide feedback on their experience by answering the questions below.
 
  1. What did you like about the application? 
  1. Could you find what you were looking for?
@@ -36,17 +36,38 @@ After completing the scenarios, test users will provide feedback on their experi
 
 ## Pre-Development User Feedback
 
+The Agile team worked directly with end user to conduct interviews and elicit requirements. Development of user stories occured after completion of the interviews. These stories were opened and tracked using our Trello backlog (as shown below). Interviews revealed that end users were primarily looking for an application that could quickly identify product recalls and associated recall details, as well as share this information with friends and family. 
+
 ![Pre-Development User Feedback](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/User Feedback.png)
 
 ## Mockup User Feedback
+
+After review of the user stories, the team worked to develop mockups of the prototype application. The team used an application called InVision to load and conduct user feedback sessions (as shown below). User entered their feedback directly into the InVision application which helped the team manage and execute on their needs. 
+
+Users offered various inputs on the look and feel of the application as well as other potential functionality the team could include.
 
 ![Mockup User Feedback](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/Mockup Feedback from Users.png)
 
 ## Initial Prototype User Feedback
 
-FIX ME
+Initial round of usability testing conducted with the end users prior to the end of the first iteration as detailed above.
 
-![Initial Prototype User Feedback](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/Mockup Feedback from Users.png)
+Team captured the following feedback items from end users in Trello (as shown from the screenshot below).  This information was prioritized and planned for the second sprint iteration.
+
+What did users like?
+- UI is very clean; colors are subtle
+- Easy to quickly understand data displayed, including class and status 
+- Liked the ability to sort by Class I, Class II and Class II
+
+What did they want to change/improve?
+- Want to change the severity from being its own element to being a background color of the body or header
+- Want to organize cards by date, with most recent appearing first
+- Want to see summary/total count at the top to know how many recalls a state had
+- Want to display ingredients in a separate section on the card to make easier to read 
+- Want to include photos of products included in recall 
+- Want a guide/tour on how to use application included
+
+![Initial Prototype User Feedback](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/Usability Testing - Round 1 Feedback.png)
 
 ## Second Prototype User Feedback
 
