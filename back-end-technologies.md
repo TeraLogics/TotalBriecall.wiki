@@ -1,31 +1,31 @@
 ## NodeJS
 
-https://github.com/joyent/node
+https://nodejs.org/ (Open Source)
 
 ## ExpressJS
 
-https://github.com/strongloop/express
+http://expressjs.com/ (Open Source)
 
 ## MongoDB
 
-https://github.com/mongodb/mongo
+https://www.mongodb.org/ (Open Source)
 
 ## Mocha
 
-https://github.com/mochajs/mocha
+http://mochajs.org/ (Open Source)
 
 ## Chai
 
-https://github.com/chaijs/chai
+http://chaijs.com/ (Open Source)
 
 ## Sinon
 
-https://github.com/cjohansen/Sinon.JS/
+http://sinonjs.org/ (Open Source)
 
 ## Supertest
 
-https://github.com/visionmedia/supertest
+https://github.com/visionmedia/supertest (Open Source)
 
 ## Apidoc.js
 
-https://github.com/apidoc/apidoc
+http://apidocjs.com/ (Open Source)
