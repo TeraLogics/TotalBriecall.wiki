@@ -20,7 +20,9 @@ Test users are listed on the [User Feedback Group] (https://github.com/TeraLogic
 
 Test users will interact with the application and complete the following high-level scenarios.
 
- 1. Identify at least 1 active product recalls impacting your state or a nearby state 
+Go to http://total-briecall-dev.herokuapp.com/browse and complete the scenarios.
+
+ 1. Search for 1 active product recall in Maryland that is a Cat I 
  1. Find product information details for the recall, including description, ingredients, severity and manufacturer 
  1. Share product recall information on Facebook
 
