@@ -22,7 +22,7 @@ Test users will interact with the application and complete the following high-le
 
 Go to http://total-briecall-dev.herokuapp.com/browse and complete the scenarios.
 
- 1. Search for 1 active product recall in Maryland that is a Cat I 
+ 1. Search for 1 product recall in Maryland that is a Cat I 
  1. Find product information details for the recall, including description, ingredients, severity and manufacturer 
  1. Share product recall information on Facebook
 
