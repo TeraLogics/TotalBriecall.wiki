@@ -6,7 +6,7 @@
 
 [User Feedback Group](https://github.com/TeraLogics/TotalBriecall/wiki/user-feedback-group)
 
-[Our Tools](https://github.com/TeraLogics/TotalBriecall/wiki/tools)
+[Our Tools](https://github.com/TeraLogics/TotalBriecall/wiki/Tools)
 
 ## Design
 
@@ -40,9 +40,9 @@
 
 [Platform as a Service](https://github.com/TeraLogics/TotalBriecall/wiki/Platform-as-a-Service)
 
-[Backend Technologies](https://github.com/TeraLogics/TotalBriecall/wiki/back-end-technologies)
+[Backend Technologies](https://github.com/TeraLogics/TotalBriecall/wiki/Back-End-Technologies)
 
-[Continuous Integration Testing](https://github.com/TeraLogics/TotalBriecall/wiki/continuous-integration)
+[Continuous Integration Testing](https://github.com/TeraLogics/TotalBriecall/wiki/Continuous-Integration)
 
 [Configuration Management](https://github.com/TeraLogics/TotalBriecall/wiki/Configuration-Management)
 
