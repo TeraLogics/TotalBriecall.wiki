@@ -1,22 +1,43 @@
-## NodeJS
+## Apidoc.js
 
-https://nodejs.org/ (Open Source)
+http://apidocjs.com/ (Open Source)
+
+## Bluebird
+
+https://github.com/petkaantonov/bluebird (Open Source)
+
+## Chai
+
+http://chaijs.com/ (Open Source)
+
+## Coveralls
+
+https://coveralls.io/ (Publicly Available)
+
+## Code Climate
+
+https://codeclimate.com/ (Publicly Available)
+
+## David
+
+https://david-dm.org/ (Publicly Available)
+
 
 ## ExpressJS
 
 http://expressjs.com/ (Open Source)
 
-## MongoDB
-
-https://www.mongodb.org/ (Open Source)
-
 ## Mocha
 
 http://mochajs.org/ (Open Source)
 
-## Chai
+## MongoDB
 
-http://chaijs.com/ (Open Source)
+https://www.mongodb.org/ (Open Source)
+
+## NodeJS
+
+https://nodejs.org/ (Open Source)
 
 ## Sinon
 
@@ -26,6 +47,6 @@ http://sinonjs.org/ (Open Source)
 
 https://github.com/visionmedia/supertest (Open Source)
 
-## Apidoc.js
+## Travis CI
 
-http://apidocjs.com/ (Open Source)
+https://travis-ci.org/ (Open Source Hosted)
