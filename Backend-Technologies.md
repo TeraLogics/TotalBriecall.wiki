@@ -1,52 +1,83 @@
-## Apidoc.js
+## [Apidoc.js](http://apidocjs.com/ )_(Open Source)_
 
-http://apidocjs.com/ (Open Source)
+Apidoc.js is an API documentation framework that uses JSDoc standards to dynamically generate API documentation. We use this as a bost build step to dynamically generate API documentation.
 
-## Bluebird
+http://apidocjs.com/
 
-https://github.com/petkaantonov/bluebird (Open Source)
+## [Bluebird](https://github.com/petkaantonov/bluebird) _(Open Source)_
 
-## Chai
+Bluebird is an A+ promises library. We use it to help create synchronous operations in a completely asynchronous environment.
 
-http://chaijs.com/ (Open Source)
+https://github.com/petkaantonov/bluebird
 
-## Coveralls
+## [Chai](http://chaijs.com/) _(Open Source)_
 
-https://coveralls.io/ (Publicly Available)
+Chai is a BDD / TDD assertion library for node and the browser. We use this library with for assertions in our unit tests.
 
-## Code Climate
+http://chaijs.com/
 
-https://codeclimate.com/ (Publicly Available)
+## [Coveralls](https://coveralls.io/) _(Publicly Available)_
 
-## David
+Coveralls is a code coverage utility. We use it to verify that our unit tests are covering all of the code we write.
 
-https://david-dm.org/ (Publicly Available)
+https://coveralls.io/
 
+## [Code Climate](https://codeclimate.com/) _(Publicly Available)_
 
-## ExpressJS
+Code Climate is a product that analyzes code in your repositories for security issues, known pitfalls, and development standards. We use it to generate a score of the overall health of the code and keep up to date with how the overall health of our code is.
 
-http://expressjs.com/ (Open Source)
+https://codeclimate.com/
 
-## Mocha
+## [David](https://david-dm.org/) _(Publicly Available)_
 
-http://mochajs.org/ (Open Source)
+David is a dependency manager. It keeps track of our Node.js dependencies and watches for newer versions. We use this to keep aware of updates to our dependencies, so we can have the latest features and security updates.
 
-## MongoDB
+https://david-dm.org/
 
-https://www.mongodb.org/ (Open Source)
+## [Express](http://expressjs.com/) _(Open Source)_
 
-## NodeJS
+Express is a minimal and flexible Node.js web application framework that provides a robust set of features for web and mobile applications. We use this as our primary web application server to serve our API and web content.
 
-https://nodejs.org/ (Open Source)
+http://expressjs.com/
 
-## Sinon
+## [Mocha](http://mochajs.org/) _(Open Source)_
 
-http://sinonjs.org/ (Open Source)
+Mocha is a feature-rich JavaScript test framework running on node.js and the browser, making asynchronous testing simple. We use this is a core of our unit testing framework.
 
-## Supertest
+http://mochajs.org/
 
-https://github.com/visionmedia/supertest (Open Source)
+## [MongoDB](https://www.mongodb.org/) _(Open Source)_
 
-## Travis CI
+MongoDB is a document based data store. We use it for session handling and as our primary data store.
 
-https://travis-ci.org/ (Open Source Hosted)
+https://www.mongodb.org/
+
+## [Node.js](https://nodejs.org/) _(Open Source)_
+
+Node.js is a platform built on Chrome's JavaScript runtime for easily building fast, scalable network applications. Node.js uses an event-driven, non-blocking I/O model that makes it lightweight and efficient, perfect for data-intensive real-time applications that run across distributed devices. We use this as our primary application container.
+
+https://nodejs.org/
+
+## [Sinon](http://sinonjs.org/) _(Open Source)_
+
+Sinon is a library that provides standalone test spies, stubs and mocks for JavaScript. We use it to help mock objects in our unit tests.
+
+http://sinonjs.org/
+
+## [Supertest](https://github.com/visionmedia/supertest) _(Open Source)_
+
+Super Test provides a high-level abstraction for testing HTTP, while still allowing you to drop down to the lower-level API provided by super-agent. We use this to help mock HTTP objects in our unit tests so we can test our route controllers.
+
+https://github.com/visionmedia/supertest
+
+## [Travis CI](https://travis-ci.org/) _(Open Source Hosted)_
+
+Travis Ci is a hosted continuous integration platform designed to help open source project test their code. We use Travis CI as our continuous integration solution. It also has many other integration which is nice too.
+
+https://travis-ci.org/
+
+## [Underscore](http://underscorejs.org/) _(Open Source)_
+
+Underscore is a JavaScript library that provides a many useful functional programming helpers without extending any built-in objects. We use this as a core piece of our application for general purpose collection iteration and object manipulation.
+
+http://underscorejs.org/
