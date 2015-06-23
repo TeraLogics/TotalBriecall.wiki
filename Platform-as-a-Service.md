@@ -1,4 +1,4 @@
-# Saving [Cheeda](http://www.urbandictionary.com/define.php?term=chedda&defid=131084) with Platform as a Service
+# Saving [Chedda](http://www.urbandictionary.com/define.php?term=chedda&defid=131084) with Platform as a Service
 
 ## Introduction
 
