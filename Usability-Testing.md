@@ -8,7 +8,7 @@ The test users' responsibilities will be to attempt to complete a set of scenari
 ##Primary User Goals
 
 The Total BrieCall usability test objectives are to enable users to:
- - Identify active product recalls impacting their area 
+ - Identify product recalls impacting their area 
  - Find product information for recalls, including description, ingredients, severity and manufacturer 
  - Share product recall information via Facebook
 
