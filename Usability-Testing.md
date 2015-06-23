@@ -20,7 +20,7 @@ Test users are listed on the [User Feedback Group] (https://github.com/TeraLogic
 
 Test users will interact with the application and complete the following high-level scenarios.
 
-Go to http://total-briecall-dev.herokuapp.com/browse and complete the scenarios.
+Go to the dev instance of the TotalBrieCall application and complete the scenarios.
 
  1. Search for 1 product recall in Maryland that is a Cat I 
  1. Find product information details for the recall, including description, ingredients, severity and manufacturer 
