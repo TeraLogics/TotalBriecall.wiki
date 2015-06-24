@@ -28,7 +28,7 @@ We never really stop prototyping, but we do begin to focus more on making the pr
 
 Our development process is done in short cycles and includes both the design, implementation, and test phases of the product. There are a handful of tools we use to help keep this process in order and running smoothly. We keep track of our product backlog, current sprint tasks, and status in [Trello](http://www.trello.com). The entire team uses it to keep track of the status of in-flight tasks, time estimates on those tasks, and which tasks have been completed. This works hand in hand with our version control system, and issue tracker to make sure that tasks are being pushed through the development process.
 
-Our overall development process is fairly simple. Design -> Prototype -> Implement -> Test -> Deploy and repeat. Sometimes the deployment part doesn't happen, but we don't like to talk about that...
+Our overall development process is fairly simple. Design -> Prototype -> Implement -> Test -> Deploy and repeat. Sometimes the deployment part doesn't happen, due to tests failing, which helps improve our reliability.
 
 ### Version Control
 
@@ -46,7 +46,7 @@ These branches were hooked into our [Slack](http://slack.com) development channe
 
 ![Slack Integration](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/SlackIntegration.PNG)
 
-Along with general feature development, our developers are also responsible for writing unit tests and running them before committing code. If any unit tests fail they are responsible for resolving the issues, and rerunning the unit tests to ensure quality. The developers also work closely with the test teams to ensure that unit tests cover all test cases. Out test teams also assist in running unit tests, documenting output, running integration tests, and running load tests. Our CI processes are also kicked off when our branches are committed to. This CI process runs the unit tests on environments that look like our production environment. The test team is also responsible for validating builds, CI reports, and hand testing our staging environments.
+Along with general feature development, our developers are also responsible for writing unit tests and running them before committing code. If any unit tests fail they are responsible for resolving the issues, and rerunning the unit tests to ensure quality. The developers also work closely with the test teams to ensure that unit tests cover all test cases. Our test teams also assist in running unit tests, documenting output, running integration tests, and running load tests. Our CI processes are also kicked off when our branches are committed to. This CI process runs the unit tests on environments that look like our production environment. The test team is also responsible for validating builds, CI reports, and hand testing our staging environments.
 
 ### Code Reviews
 
@@ -63,3 +63,4 @@ Code Climate is a tool that we use during our development process to look at the
 ### Issue tracking
 
 Finally we use GitHub's [issue tracker] (https://github.com/TeraLogics/TotalBriecall/issues) to track issues found while testing. These are either issues that are found via breaking issues in QA, or by product managers reporting production issues with the product, and/or pointing out unfulfilled requirements. These issues are combed, but into the backlog, and prioritized back into the development process.
+![GitHub Issues](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/github issues.png)
