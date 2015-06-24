@@ -16,7 +16,7 @@ For this project we used [InVision](http://www.invisionapp.com/) to help with us
 
 Here is the link to our InVision interactive design board: https://projects.invisionapp.com/share/UF3C22AEK#/screens
 
-To see the stakeholder feedback turn on the comments in the bottom left.
+_Note: To see the stakeholder feedback turn on the comments in the bottom left._
 
 ### Rapid Prototyping
 
