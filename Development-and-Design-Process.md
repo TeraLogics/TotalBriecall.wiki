@@ -42,7 +42,11 @@ Once our initial repository was set up and the branches were in place we began c
 
 ## Testing and Quality Control
 
-These branches were hooked into our [Slack](http://slack.com) development channels, so our teams get notifications when commits are made. Along with general feature development, our developers are also responsible for writing unit tests and running them before committing code. If any unit tests fail they are responsible for resolving the issues, and rerunning the unit tests to ensure quality. The developers also work closely with the test teams to ensure that unit tests cover all test cases. Out test teams also assist in running unit tests, documenting output, running integration tests, and running load tests. Our CI processes are also kicked off when our branches are committed to. This CI process runs the unit tests on environments that look like our production environment. The test team is also responsible for validating builds, CI reports, and hand testing our staging environments.
+These branches were hooked into our [Slack](http://slack.com) development channels, so our teams get notifications when commits are made.
+
+![Slack Integration](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/SlackIntegration.png)
+
+Along with general feature development, our developers are also responsible for writing unit tests and running them before committing code. If any unit tests fail they are responsible for resolving the issues, and rerunning the unit tests to ensure quality. The developers also work closely with the test teams to ensure that unit tests cover all test cases. Out test teams also assist in running unit tests, documenting output, running integration tests, and running load tests. Our CI processes are also kicked off when our branches are committed to. This CI process runs the unit tests on environments that look like our production environment. The test team is also responsible for validating builds, CI reports, and hand testing our staging environments.
 
 ### Code Reviews
 
