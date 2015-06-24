@@ -8,6 +8,10 @@
 
 [Our Tools](https://github.com/TeraLogics/TotalBriecall/wiki/Tools)
 
+## Digital Services Playbook
+
+[Following the Digital Services Playbook](https://github.com/TeraLogics/TotalBriecall/wiki/Digital-Services-Playbook)
+
 ## Design
 
 ### Human-Centered Approach
@@ -47,7 +51,6 @@
 [Configuration Management](https://github.com/TeraLogics/TotalBriecall/wiki/Configuration-Management)
 
 [Continuous Monitoring](https://github.com/TeraLogics/TotalBriecall/wiki/Continuous-Monitoring)
-
 
 ## Installation
 
