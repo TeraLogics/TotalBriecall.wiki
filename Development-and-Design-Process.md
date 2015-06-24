@@ -16,18 +16,40 @@ For this project we used [InVision](http://www.invisionapp.com/) to help with us
 
 Here is the link to our InVision interactive design board: https://projects.invisionapp.com/share/UF3C22AEK#/screens
 
+To see the stakeholder feedback turn on the comments in the bottom left.
+
 ### Rapid Prototyping
 
 We usually attempt to get to this phase pretty fast because, lets face it, looking at pictures of a design isn't quite as cool as touching it. Rapid prototyping also allows us to dig in a little deeper on the user experience (UX) or the backend problems that may be found with initial designs. This process is where the product began to take shape, the concepts were fleshed out and the nitty gritty of the product begins.  Once we have a stakeholder approved version of a prototype, the design phase is pushed to the side (only slightly) to begin the work of actually making the buttons do actions, the links navigate, and the data flow.
 
-We never really stop prototyping because thats what Agile is all about, but we do begin to focus more on making the product work since the design is fairly set. This doesn't mean that the design can't change or that issues, new requirements, and stakeholder feedback don't get implemented. It means that we begin to get more serious and have a start travelling down the road to completion.
+We never really stop prototyping, but we do begin to focus more on making the product work since the design is fairly set. This doesn't mean that the design can't change or that issues, new requirements, and stakeholder feedback don't get implemented. It means that we begin to get more serious and start travelling down the road to completion.
 
-### Implementation
+## Development Process
 
-## Code Review Process
+Our development process is done in short cycles and includes both the design, implementation, and test phases of the product. There are a handful of tools we use to help keep this process in order and running smoothly. We keep track of our product backlog, current sprint tasks, and status in [Trello](http://www.trello.com). The entire team uses it to keep track of the status of in-flight tasks, time estimates on those tasks, and which tasks have been completed. This works hand in hand with our version control system, and issue tracker to make sure that tasks are being pushed through the development process.
 
-Code Climate, review master merge
+Our overall development process is fairly simple. Design -> Prototype -> Implement -> Test -> Deploy and repeat. Sometimes the deployment part doesn't happen, but we don't like to talk about that...
 
-# github usage
-## branch usage
+### Version Control
+
+We use git for version control, primarily [GitHub](https://github.com) for this project. We initially set up a repository, made some basic commits, then branched out from our master into a development branch:
+
+![Branches](branches.png)
+
+Once our initial repository was set up and the branches were in place we began commit changes to the development branch. Once the development branch was in a good enough state, we merged those changes into the master branch. If we had major features, we created a feature branch based off of the development branch and worked on the feature.  Once the feature was complete it was merged back into the development branch.
+
+![Git](Git.png)
+
+## Testing and Quality Control
+
+These branches were hooked into our [Slack](http://slack.com) development channels, so our teams get notifications when commits are made. Along with general feature development, our developers are also responsible for writing unit tests and running them before committing code. If any unit tests fail they are responsible for resolving the issues, and rerunning the unit tests to ensure quality. The developers also work closely with the test teams to ensure that unit tests cover all test cases. Out test teams also assist in running unit tests, documenting output, running integration tests, and running load tests. Our CI processes are also kicked off when our branches are committed to. This CI process runs the unit tests on environments that look like our production environment. The test team is also responsible for validating builds, CI reports, and hand testing our staging environments.
+
+### Code Reviews
+
+Part of our quality control process is code reviews. We do a couple different kinds of code reviews. If the change was a basic bug fix, another developer can review the code to make sure it follows our style guides, it doesnt have logic issues, or security issues. If the change is a larger change, or a feature addition a small team including a few developers, an architect, and a designer review the code for a variety of issues such as: style, complexity, logic issues, and general requirement implementation.
+
+#### Code Climate
+#### review master merge
+
+
 
