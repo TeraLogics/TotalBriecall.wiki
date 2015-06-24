@@ -21,8 +21,9 @@ To achieve these goals, we user a variety of agile management tools (shown below
    - Task board generated for each sprint iteration  
 
  - Benefits  
-   - Allows users to directly input their requirements for analysis and fulfillment 
-   - Enhances team visibility into sprint tasking and status (for both development team and management)
+   - Allows users to directly input their requirements for analysis and fulfillment
+   - Works with mobile devices so employees can view tasks from their device of choice
+   - Enhances real-time team visibility into sprint tasking and status (for both development team and management)
    - Promotes accountability for task assignments 
 
 ### [Github] (https://github.com/)
@@ -38,7 +39,10 @@ To achieve these goals, we user a variety of agile management tools (shown below
      - Test cases
 
  - Benefits
+  - Improves developer collaboration through git branches and merging
+  - Ensures code archives are maintained through commit logs and branches
   - Provides real-time activity stream of code changes and check-ins to keep team members up to date on changes
+  - Makes code issues and improvements visible across the team
   - Enhances code reviews process to ensure coding standards are met
 
 ### [Slack] (https://slack.com)
@@ -49,6 +53,7 @@ To achieve these goals, we user a variety of agile management tools (shown below
      - Private groups
   - Changes communication from point-to-point to collaborative discussions
   - Creates a direct and open environment for the team to stay in tune on projects and tasking
+  - Multiple web integrations with other popular development tools or custom webhooks
 
  - Benefits
   - Centralizes communication into one place, making it easier for staff to search, find and act on

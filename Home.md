@@ -66,6 +66,6 @@
 
 ## Sprint Closing & Retrospective Meetings
 
-[Sprint Closing Meetings] (https://github.com/TeraLogics/TotalBriecall/wiki/Sprint-Closing-&-Retrospective-Documentation)
+[Sprint Closing Meetings] (https://github.com/TeraLogics/TotalBriecall/wiki/Sprint-Closing-&-Retrospective-Documentation#sprint-closing-meetings)
 
-[Sprint Retrospective] (https://github.com/TeraLogics/TotalBriecall/wiki/Sprint-Closing-&-Retrospective-Documentation)
+[Sprint Retrospective] (https://github.com/TeraLogics/TotalBriecall/wiki/Sprint-Closing-&-Retrospective-Documentation#sprint-retrospective)
