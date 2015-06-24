@@ -34,11 +34,11 @@ Our overall development process is fairly simple. Design -> Prototype -> Impleme
 
 We use git for version control, primarily [GitHub](https://github.com) for this project. We initially set up a repository, made some basic commits, then branched out from our master into a development branch:
 
-![Branches](branches.png)
+![Branches](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/branches.png)
 
 Once our initial repository was set up and the branches were in place we began commit changes to the development branch. Once the development branch was in a good enough state, we merged those changes into the master branch. If we had major features, we created a feature branch based off of the development branch and worked on the feature.  Once the feature was complete it was merged back into the development branch.
 
-![Git](Git.png)
+![Git](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/Git.png)
 
 ## Testing and Quality Control
 
