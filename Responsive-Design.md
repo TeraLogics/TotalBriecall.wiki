@@ -20,12 +20,12 @@ We targeted 3 types of users, desktop/laptop, tablet and mobile phone.  Our goal
 
 ### Desktop
 
-[Desktop](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/responsive-desktop.png)
+![Desktop](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/responsive-desktop.png)
 
 ### Tablet
 
-[Tablet](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/responsive-tablet.png)
+![Tablet](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/responsive-tablet.png)
 
 ### Phone
 
-[Phone](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/responsive-phone.png)
+![Phone](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/responsive-phone.png)
