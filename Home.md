@@ -10,7 +10,7 @@
 
 ## Digital Services Playbook
 
-[Following the Digital Services Playbook](https://github.com/TeraLogics/TotalBriecall/wiki/Digital-Services-Playbook)
+[How We Follow Digital Services Playbook](https://github.com/TeraLogics/TotalBriecall/wiki/Digital-Services-Playbook)
 
 ## Design
 
