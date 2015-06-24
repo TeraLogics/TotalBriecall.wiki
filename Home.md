@@ -55,6 +55,8 @@
 
 ## Prototype
 
+[Requirements](https://github.com/TeraLogics/TotalBriecall/wiki/Requirements)
+
 [Prototype](http://total-briecall.herokuapp.com/)
 
 ## License
