@@ -28,7 +28,7 @@ To achieve these goals, we user a variety of agile management tools (shown below
 ### [Github] (https://github.com/)
  - Overview
   - Web-based code repository manager
-   - Contains wiki and issue tracking features
+   - Contains [wiki] (https://github.com/TeraLogics/TotalBriecall/wiki) and [issue] (https://github.com/TeraLogics/TotalBriecall/issues) tracking features
    - Assists with code reviews
    - Primary mechanism for tracking and managing [bugs & issues] (https://github.com/TeraLogics/TotalBriecall/issues) reported to delivery team 
    - Uses branches to store code, along with the wiki for internal docs, such as:
