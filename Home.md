@@ -63,3 +63,9 @@
 [Prototype](http://total-briecall.herokuapp.com/)
 
 ## License
+
+## Sprint Closing & Retrospective Meetings
+
+[Sprint Closing Meetings] (https://github.com/TeraLogics/TotalBriecall/wiki/Sprint-Closing-&-Retrospective-Documentation)
+
+[Sprint Retrospective] (https://github.com/TeraLogics/TotalBriecall/wiki/Sprint-Closing-&-Retrospective-Documentation)
