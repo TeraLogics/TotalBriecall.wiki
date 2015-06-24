@@ -1,5 +1,7 @@
 # Configuration Management, Heroku, and You
 
+_Looking for the application [configuration](https://github.com/TeraLogics/TotalBriecall/wiki/Configuration)?_
+
 Configuration Management tasks are greatly reduced because Total Briecall uses a PaaS solution (Heroku).
 
 Other than what application is on the machine, the actual configuration of the OS instance does not matter as it is completely managed by the PaaS solution.  Because of this the only configuration we are responsible for is the configuration and management of our actual application code and application dependencies.
