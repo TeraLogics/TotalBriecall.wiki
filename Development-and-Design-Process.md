@@ -46,10 +46,8 @@ These branches were hooked into our [Slack](http://slack.com) development channe
 
 ### Code Reviews
 
-Part of our quality control process is code reviews. We do a couple different kinds of code reviews. If the change was a basic bug fix, another developer can review the code to make sure it follows our style guides, it doesnt have logic issues, or security issues. If the change is a larger change, or a feature addition a small team including a few developers, an architect, and a designer review the code for a variety of issues such as: style, complexity, logic issues, and general requirement implementation.
+Part of our quality control process is code reviews. We do a couple different kinds of code reviews. If the change was a basic bug fix, another developer can review the code to make sure it follows our style guides, and that it doesn't have logic issues, or security issues. If the change is a larger change, or a feature addition, a small team including a few developers, an architect, and a designer review the code for a variety of issues such as: style, complexity, logic issues, security issues, and general requirement implementation.
 
-#### Code Climate
-#### review master merge
+### Code Climate
 
-
-
+Code Climate is a tool that we use during our development process to look at the quality of our code over time. It 
