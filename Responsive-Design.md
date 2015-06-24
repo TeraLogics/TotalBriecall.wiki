@@ -28,4 +28,4 @@ We targeted 3 types of users, desktop/laptop, tablet and mobile phone.  Our goal
 
 ### Phone
 
-![Phone](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/responsive-phone.png)
+![Phone](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/responsive-mobile.png)
