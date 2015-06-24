@@ -14,11 +14,13 @@ This table indicates in what version each of these deprecated settings will be r
 
 # *Configuration Settings*
 
-* `NODE_ENV` - The environment. (**default** = ``"production"``)
+* `FACEBOOK_APPID` - The app ID for the desired Facebook app.
 
 * `MONGOLAB_URI` - The url to the mongo DB instance.
 
 * `NEWRELIC_KEY` - The license key for newrelic.
+
+* `NODE_ENV` - The environment. (**default** = ``"production"``)
 
 * `PORT` - The port to listen on. (**default** = `5000`)
 
