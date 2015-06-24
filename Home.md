@@ -55,7 +55,7 @@
 
 ## Prototype
 
-[Requirements](https://github.com/TeraLogics/TotalBriecall/wiki/Requirements)
+[Supported Browsers](https://github.com/TeraLogics/TotalBriecall/wiki/Supported-Browsers)
 
 [Prototype](http://total-briecall.herokuapp.com/)
 
