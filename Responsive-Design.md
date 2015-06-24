@@ -1,6 +1,6 @@
 ## Our Approach
 
-We use the Twitter Bootstrap Grid system to design responsive interfaces for desktop and mobile clients.
+We use the Twitter Bootstrap grid layout to design responsive interfaces for desktop and mobile clients.  The bootstrap grid system uses CSS classes to break the page into columns, and will resize and shift the columns depending on the device and screen size.  We align content to the grid by placing it inside HTML containers (div, span, etc.) which can then be drawn specifically for the end user's device.  In our application, 3 recall cards are displayed horizontally on a desktop, 2 across on a tablet, and only 1 per row on a mobile device.  We have created a single display that dynamically responds to the user's screen.
 
 ## Target Devices
 
