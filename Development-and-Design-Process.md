@@ -62,4 +62,4 @@ Code Climate is a tool that we use during our development process to look at the
 
 ### Issue tracking
 
-Finally we use GitHub's issue tracker to track issues found while testing. These are either issues that are found via breaking issues in QA, or by product managers reporting production issues with the product, and/or pointing out unfulfilled requirements. These issues are combed, but into the backlog, and prioritized back into the development process.
+Finally we use GitHub's [issue tracker] (https://github.com/TeraLogics/TotalBriecall/issues) to track issues found while testing. These are either issues that are found via breaking issues in QA, or by product managers reporting production issues with the product, and/or pointing out unfulfilled requirements. These issues are combed, but into the backlog, and prioritized back into the development process.
