@@ -60,7 +60,7 @@
 
 [Supported Browsers](https://github.com/TeraLogics/TotalBriecall/wiki/Supported-Browsers)
 
-[Prototype](http://total-briecall.herokuapp.com/){:target="_blank"}
+<a href="http://total-briecall.herokuapp.com/" target="_blank">Prototpe</a>
 
 ## License
 
