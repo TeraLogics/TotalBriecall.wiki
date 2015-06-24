@@ -1,4 +1,4 @@
-## Framing 
+## Framing "Frame The Design"
 
 (will use notes from design planning discussion)
 
@@ -6,7 +6,7 @@
 
 ![User Stories](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/User Stories Backlog.png)
 
-## Ideation "Mockups"
+## Ideation "Get Visual"
 
 We use [Invision](https://github.com/TeraLogics/TotalBriecall/wiki/tools#invision) to collect early feedback from users with mockups.
 
@@ -18,6 +18,6 @@ We use [Invision](https://github.com/TeraLogics/TotalBriecall/wiki/tools#invisio
 
 Invision
 
-## Implementation "Prototyping"
+## Implementation "Live Prototyping"
 
 ![Mockups](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/prototype-implementation.png)
