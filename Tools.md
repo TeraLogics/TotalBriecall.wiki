@@ -30,7 +30,7 @@ To achieve these goals, we user a variety of agile management tools (shown below
   - Web-based code repository manager
    - Contains wiki and issue tracking features
    - Assists with code reviews
-   - Primary mechanism for tracking and managing bugs & issues reported to delivery team
+   - Primary mechanism for tracking and managing [bugs & issues] (https://github.com/TeraLogics/TotalBriecall/issues) reported to delivery team 
    - Uses branches to store code, along with the wiki for internal docs, such as:
      - Design / mockups
      - Development notes
@@ -41,7 +41,7 @@ To achieve these goals, we user a variety of agile management tools (shown below
   - Provides real-time activity stream of code changes and check-ins to keep team members up to date on changes
   - Enhances code reviews process to ensure coding standards are met
 
-### [Slack] (https://teralogics.slack.com)
+### [Slack] (https://slack.com)
  - Overview
   - Primary team chat application that works on three levels:  
      - Channel based communications
@@ -56,7 +56,7 @@ To achieve these goals, we user a variety of agile management tools (shown below
   - Reduces dependency on emails
   - Connects via API to key services/tools in our development process (e.g. Google Apps, Trello, GitHub, TravisCI), creating a central location for viewing updates and status
    
-### [Invision] (https://http://www.invisionapp.com//)
+### [Invision] (http://www.invisionapp.com)
  - Overview 
   - Rapid prototyping tool for User Interfaces
    - Create interactive UI mockups for multiple screen sizes simultaneously
