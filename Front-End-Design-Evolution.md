@@ -12,7 +12,7 @@
 
 ![Initial Working Prototpe](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/mobile-usability-test.png)
 
-## Resived Prototype after User Feedback
+## Revised Prototype after User Feedback
 
 ![Frontend In-Development](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/frontend-evolution-cards.png)
 
@@ -20,6 +20,4 @@
 
 ## Final Frontend Design
 
-Fix Me
-
-![Final Frontend Design](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/whiteboard.jpg)
+# **** TBC ****

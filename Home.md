@@ -1,6 +1,8 @@
-# Welcome to the TotalBriecall wiki!
+# Welcome to the Total Briecall Wiki!
+Contained in these pages is a detailed overview of our Agile development processes, our toolset and our design strategies.
 
 ## Our Team
+Our team is composed of: the **Agile Delivery Team**, responsible for the management, design, implementation and deployment of the application; and, the **User Feedback Group**, responsible for providing user-experience input on the deliverables from each iteration. Our team uses several **Tools** to facilitate our processes and enhance communication.
 
 [Agile Delivery Team](https://github.com/TeraLogics/TotalBriecall/wiki/agile-delivery-team)
 
@@ -10,7 +12,7 @@
 
 ## Digital Services Playbook
 
-[How We Follow Digital Services Playbook](https://github.com/TeraLogics/TotalBriecall/wiki/Digital-Services-Playbook)
+[How We Follow the Digital Services Playbook](https://github.com/TeraLogics/TotalBriecall/wiki/Digital-Services-Playbook)
 
 ## Design
 
@@ -36,7 +38,7 @@
 
 [Development Design](https://github.com/TeraLogics/TotalBriecall/wiki/Design)
 
-[Development and Design Process] (https://github.com/TeraLogics/TotalBriecall/wiki/Development-and-Design-Process)
+[Development and Design Process](https://github.com/TeraLogics/TotalBriecall/wiki/Development-and-Design-Process)
 
 [Backend Design Evolution](https://github.com/TeraLogics/TotalBriecall/wiki/Backend-Design-Evolution)
 
@@ -64,10 +66,10 @@
 
 ## License
 
-Fill me in
+Total Briecall is released under the [MIT License](https://github.com/TeraLogics/TotalBriecall/blob/master/LICENSE).
 
 ## Sprint Closing & Retrospective Meetings
 
-[Sprint Closing Meetings] (https://github.com/TeraLogics/TotalBriecall/wiki/Sprint-Closing-&-Retrospective-Documentation#sprint-closing-meetings)
+[Sprint Closing Meetings](https://github.com/TeraLogics/TotalBriecall/wiki/Sprint-Closing-&-Retrospective-Documentation#sprint-closing-meetings)
 
-[Sprint Retrospective] (https://github.com/TeraLogics/TotalBriecall/wiki/Sprint-Closing-&-Retrospective-Documentation#sprint-retrospective)
+[Sprint Retrospective](https://github.com/TeraLogics/TotalBriecall/wiki/Sprint-Closing-&-Retrospective-Documentation#sprint-retrospective)

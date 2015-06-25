@@ -1,14 +1,12 @@
-#Usability Testing
-
 ##Purpose
 
-This wiki page describes the plan for conducting usability testing during the development of the Total BrieCall prototype application. The goal of usability testing is to identify potential design concerns and improve the efficiency, productivity, and overall user satisfaction of the application.
+This wiki page describes the plan for conducting usability testing during the development of the Total Briecall prototype application. The goal of usability testing is to identify potential design concerns and improve the efficiency, productivity, and overall user satisfaction of the application.
 
-The test users' responsibilities will be to attempt to complete a set of scenarios presented to them in as efficient and timely a manner as possible, and to provide feedback regarding the usability and acceptability of the user interface.  Test users are directed to provide honest opinions regarding the usability of the application through post-session questionnaires and feedback sessions.
+The test users' responsibilities were to attempt to complete a set of scenarios presented to them in as efficient and timely a manner as possible, and to provide feedback regarding the usability and acceptability of the user interface.  Test users were directed to provide honest opinions regarding the usability of the application through post-session questionnaires and feedback sessions.
 
 ##User Goals
 
-The Total BrieCall usability test objectives are to enable users to:
+The Total Briecall usability test objectives were to enable users to:
  - Identify product recalls impacting their area 
  - Find product information for recalls, including description, ingredients, severity and manufacturer 
  - Share product recall information via Facebook
@@ -19,7 +17,7 @@ Test users are listed on the [User Feedback Group] (https://github.com/TeraLogic
 
 ##Pre-Development User Feedback
 
-The Agile team worked directly with end users to conduct interviews and elicit requirements. Development of user stories occurred after completion of the interviews. These stories were opened and tracked using our Trello backlog (as shown below). Interviews revealed that end users were primarily looking for an application that could quickly identify product recalls and associated recall details in their local areas, as well as share this information with friends and family. 
+The Agile team worked directly with end users to conduct interviews and elicit requirements. Development of user stories occurred after completion of the interviews. These stories were opened and tracked using our Trello User Feedback board, as seen below. Interviews revealed that end users were primarily looking for an application that could quickly identify product recalls and associated recall details in their local areas, as well as share this information with friends and family. 
 
 ![Pre-Development User Feedback](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/User Feedback.png)
 
@@ -32,29 +30,27 @@ Users offered various inputs on the look and feel of the application as well as 
 ![Mockup User Feedback](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/Mockup Feedback from Users.png)
 
 ##Test Scenarios
+Test users interacted with the application and completed the following high-level scenarios:
 
 ###Round 1
-Test users will interact with the application and complete the following high-level scenarios.
 
-Go to the dev instance of the TotalBrieCall application and complete the scenarios.
+Go to the dev instance of the Total Briecall application and complete the following scenarios:
 
- 1. Search for 1 product recall in Maryland that is a Cat I 
+ 1. Search for one product recall in Maryland that is a Cat I 
  1. Find product information details for the recall, including description, ingredients, severity and manufacturer 
 
 ###Round 2
 
-Test users will interact with the application and complete the following high-level scenarios.
+Go to the dev instance of the Total Briecall application and complete the following scenarios:
 
-Go to the dev instance of the TotalBrieCall application and complete the scenarios.
-
- 1. Identify 2 product recalls (active or terminated) in VA that are classified as 'Danger' or 'Warning'
+ 1. Identify two product recalls (active or terminated) in VA that are classified as 'Danger' or 'Warning'
  1. Find product information details for the recall, including description, ingredients, severity and manufacturer 
- 1. Share recall information for 1 product on Facebook or via email
+ 1. Share recall information for one product on Facebook or via email
  1. Perform actions 1 and 2 on your cell phone
 
-##Post Testing Questions
+## Post-Testing Questions
 
-After completing the scenarios, test users provide feedback on their experience by answering the questions below.
+After completing the scenarios, test users provided feedback on their experience by answering the questions below:
 
 ###Round 1
 
@@ -72,14 +68,14 @@ After completing the scenarios, test users provide feedback on their experience 
 
 ###Round 1
 
-Team conducted an initial round of usability testing with end users prior to the end of the first sprint iteration. Team captured the following feedback items from end users in Trello (as shown from the screenshot below).  This information was prioritized and planned for the second sprint iteration.
+The team conducted an initial round of usability testing with end users prior to the end of the first sprint iteration. The team captured the following feedback items from end users in Trello, as shown below.  This information was prioritized and scoped into the second sprint iteration.
 
-What did users like?
+##### What did users like?
 - UI is very clean; colors are subtle
 - Easy to quickly understand data displayed, including class and status 
 - Liked the ability to sort by Class I, Class II and Class II
 
-What did they want to change/improve?
+##### What did they want to change/improve?
 - Want to change the severity from being its own element to being a background color of the body or header
 - Want to organize cards by date, with most recent appearing first
 - Want to see summary/total count at the top to know how many recalls a state had
@@ -93,12 +89,12 @@ What did they want to change/improve?
 
 ###Round 2
 
-Team conducted a second round of usability testing with end users prior to the end of the second iteration. Team captured the following feedback items from end users in Trello.
+The team conducted a second round of usability testing with end users prior to the end of the second iteration. Team captured the following feedback items from end users in Trello.
 
-What did users feel improved since Round 1 testing?
+##### What did users feel improved since Round 1 testing?
 - XXX
 
-What did they still want to change or improve?
+##### What did they still want to change or improve?
 - XXXX
 
 ![Prototype Iteration 2](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/Working Prototype Iteration 2.png)
