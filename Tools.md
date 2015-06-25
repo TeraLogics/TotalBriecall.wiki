@@ -1,6 +1,6 @@
 ## Agile Development Process & Tools
 
-Our agile development process ensures delivered results meet client objectives through continuous user engagement, analytics and feedback. Each sprint cycle focuses on the most important requirements first. Each sprint cycle incrementally plans, designs, builds, tests and deploys prioritized capabilities. Requirements serve as the foundation of our efforts, but user engagement through demos, feedback sessions and metrics clarify how to implement the requirements and refine the success criteria for user stories. As requirements and solutions iteratively evolve through collaboration and incremental delivery, we remain flexible, scalable and adaptable to user needs. 
+Our agile development process ensures delivered results meet client objectives through continuous user engagement, analytics and feedback. Sprint cycles focuses on the most important requirements first. Each sprint cycle incrementally plans, designs, builds, tests, and deploys prioritized capabilities. Requirements serve as the foundation of our efforts, but user engagement through demos, feedback sessions and metrics clarify how to implement the requirements and refine the success criteria for user stories. As requirements and solutions iteratively evolve through collaboration and incremental delivery, we remain flexible, scalable and adaptable to user needs. 
 
 Primary goals/objectives for using the Agile development framework at TeraLogics:
 
@@ -12,11 +12,11 @@ Primary goals/objectives for using the Agile development framework at TeraLogics
 - Remove impediments in a prioritized and systematic manner
 - Improve employee satisfaction by empowering employees and promoting self-management, team communication, learning, and value-building
 
-To achieve these goals, we user a variety of agile management tools (shown below) to streamline delivery.
+To achieve these goals and streamline delivery, we use a variety of agile management tools (shown below):
 
 ### [Trello] (https://trello.com)
  - Overview
-  - Primary agile management tool to track and manage sprint priorities  
+  - Primary agile management tool used to track and manage sprint priorities  
    - Tracks sprint task assignments via boards, cards and checklists
    - Task board generated for each sprint iteration  
 
@@ -60,7 +60,7 @@ To achieve these goals, we user a variety of agile management tools (shown below
   - Multiple web integrations with other popular development tools or custom webhooks
 
  - Benefits
-  - Centralizes communication into one place, making it easier for staff to search, find and act on
+  - Centralizes communication in one place, making it easier for staff to search, find, and act on
   - Creates open or private channels for projects, groups and topics for the team to share, reducing lost or split communication 
   - Reduces dependency on emails
   - Connects via API to key services/tools in our development process (e.g. Google Apps, Trello, GitHub, TravisCI), creating a central location for viewing updates and status
