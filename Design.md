@@ -12,10 +12,10 @@ The model consist of data from two different sources, the API, and MongoDB.  The
 ![Design](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/Models%20Diagram.png)
 
 ## Controller
-There are two main controllers in the application, the FoodRecalls controller and the Comments controller. The FoodRecalls controller retrieves FoodRecalls from the FDA API, while the Comments controller retrieves and creates Comments.
+There are two main controllers in the application, the `recalls` controller and the `comments` controller. The `recalls` controller retrieves `FoodRecall`s from the FDA adapter, while the `comments` controller retrieves and creates `Comments` from the `mongo` adapter. These results are, in some case, manipulated and returned bac for rendering.
 
 ## View
-The application consist of two main views, the recalls view, and the details view.  The recalls view uses the FoodRecalls controller to get food recall data for rendering. The details view combines both the FoodRecalls controller and the Comments controller in order to render its data. Adding and viewing existing comments uses the Comments controller while the FoodRecall details are retrieved from the FoodRecalls controller.
+The application consist of two main view sets, the sites views and the api view. the sites main views are the `browse` view, and the `recall` view, while the `api` view is JSON data direct from the api.  The `browse` view uses the `recalls` controller to get `FoodResults` data for rendering. The `recall` view combines both the `recalls` controller and the `comments` controller in order to render its data. Adding comments uses the `comments` controller while the `FoodRecall` model is retrieved from the `recalls` controller.
 
 # Process Flow
 
