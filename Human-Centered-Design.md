@@ -26,4 +26,6 @@ Invision
 
 ## Implementation "Live Prototyping"
 
+During the development stages of the sprint cycles, the team employed rapid prototyping (human centered design: “Rapid Prototyping”) to quickly build and test various components of the prototype, including localizing product defect information and formatting product information display. The prototype was deployed to a publicly available repository (GitHub) and end users were engaged again to review the first iteration of the prototype, providing real-time feedback for incorporation in the second sprint cycle. 
+
 ![Mockups](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/prototype-implementation.png)
