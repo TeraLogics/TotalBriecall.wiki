@@ -74,3 +74,39 @@ _Note: If you do not have a [GitHub](https://github.com) account, select 'Sign u
 1. Select the 'Wait for CI to pass before deploy' check box, then click the 'Enable Automatic Deploys' button
 
 ![Enabling Continuous Integration](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/heroku-ci.gif)
+
+# Facebook App ID
+
+## Login / Create Account
+
+Log into or create an account on Facebook.
+
+## Access Developers' Page
+
+Go to [Facebook's Developers page](https://developers.facebook.com). It will ask you to accept their user agreement. If you agree, continue.
+
+## Setup New Facebook App
+
+In the upper left hand corner, there should be a link for 'My Apps'. Click the button, then select 'Add a New App':
+![New App](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/fbdev-new-app.jpg)
+
+From the modal dialog that comes up, select 'Website':
+![Website App](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/fbdev-web-app.jpg)
+
+Enter in a name for your app. We needed our main app as well as some development apps, so you can see how we named ours below.
+Enter a name, and then hit 'Create New Facebook App ID'.
+![App Name](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/fbdev-app-name.jpg)
+
+Wait for Facebook to generate your app. Once it's done, you will get a small options dialog. Unless you have made another app before that
+you want to attach this as a test app to, select no for the first option. For category, we went with 'Reference'. Afterwards, click 'Create App ID'.
+![New App Dialog](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/fbdev-newapp-dialog.jpg)
+
+It will show you more information about their SDK, which you don't need. At the bottom of the page should be a box for the url you will be using with the app. Our main app uses 'total-briecall.herokuapp.com'. Enter whatever url your app will be using. It is important to match the url correctly. Once entered, hit 'Next'.
+![New App Dialog](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/fbdev-app-url.jpg)
+
+Facebook will then show you some more integration information, which you also don't need. At the bottom under 'Next Steps' is a link to the app's [Developer Dashboard](https://developers.facebook.com/apps/).
+
+## Get App ID
+
+Go to your app's [Developer Dashboard](https://developers.facebook.com/apps/). At the top will be a window with 'App ID'. Use that ID in your Heroku configuration under the key 'FACEBOOK_APPID'.
+![App Dashboard](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/fbdev-app-dash.jpg)
