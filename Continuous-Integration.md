@@ -12,7 +12,7 @@ We chose [Mocha](http://mochajs.org/) for our unit and integration testing. Moch
 
 **_Since this is a public repository, the results are also public and available at: https://travis-ci.org/TeraLogics/TotalBriecall_**
 
-[Travis CI](https://travis-ci.org/) is an externally hosted CI system that integrates very well with open and private [GitHub](https://github.com) projects. It is an open source project that integrates well with our code coverage utilities and with [Heroku](http://heroku.com). We chose [Travis CI](https://travis-ci.org/) for its integration points, easy to use interface and reporting mechanisms. Since [Travis CI](https://travis-ci.org/) is open source it can be hosted internally with the appropriate resources.
+[Travis CI](https://travis-ci.org/) is an externally hosted CI system that integrates very well with open and private [GitHub](https://github.com) projects as well with our code coverage utilities and with [Heroku](http://heroku.com). We chose [Travis CI](https://travis-ci.org/) for its integration points, easy to use interface and reporting mechanisms. Since [Travis CI](https://travis-ci.org/) is open source it can be hosted internally with the appropriate resources.
 
 ### Set Up
 
