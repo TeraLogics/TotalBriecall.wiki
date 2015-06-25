@@ -8,9 +8,7 @@
 
 ## Initial Working Prototype
 
-Fix Me
-
-![Initial Working Prototpe](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/whiteboard.jpg)
+![Initial Working Prototpe](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/mobile-usability-test.png)
 
 ## Resived Prototype after User Feedback
 
