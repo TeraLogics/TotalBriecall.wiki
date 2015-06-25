@@ -57,11 +57,11 @@ Part of our quality control process included code reviews. If the change was a b
 ![Code Review](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/Code%20Review%20Meeting.jpg)
 ### Code Climate
 
-Code Climate is a tool that we use during our development process to look at the quality of our code over time. You can see a more detailed view of what it does and how it works in the [Continuous Integration](https://github.com/TeraLogics/TotalBriecall/wiki/Continuous-Integration#code-climate) wiki page. Ultimately we use this tool to help our team identify pitfalls, and quality issues in our code. Our Testing/QC team is responsible for reviewing this content and reporting important issues.
+Code Climate is a tool that we use during our development process to evaluate the quality of our code over time. You can see a more detailed view of what it does and how it works on the [Continuous Integration](https://github.com/TeraLogics/TotalBriecall/wiki/Continuous-Integration#code-climate) wiki page. Ultimately, we use this tool to help our team identify pitfalls, and quality issues in our code. Our Testing/QC team is responsible for reviewing this content and reporting important issues.
 
 ![Code Climate](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/CodeClimate.png)
 
 ### Issue tracking
 
-Finally we use GitHub's [issue tracker] (https://github.com/TeraLogics/TotalBriecall/issues) to track issues found while testing. These are either issues that are found via breaking issues in QA, or by product managers reporting production issues with the product, and/or pointing out unfulfilled requirements. These issues are combed, but into the backlog, and prioritized back into the development process.
+Finally, we use GitHub's [issue tracker] (https://github.com/TeraLogics/TotalBriecall/issues) to track issues found while testing. These are either issues that are found through breaking issues in QA or by product managers reporting production issues with the product and/or pointing out unfulfilled requirements. These issues are combined, put into the backlog, and prioritized back into the development process.
 ![GitHub Issues](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/github issues.png)
