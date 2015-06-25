@@ -14,9 +14,7 @@
 
 ## Resived Prototype after User Feedback
 
-Fix Me
-
-![Revised Prototype after User Feedback](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/whiteboard.jpg)
+![Initial Working Prototpe](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/frontend-evolution-cards.png)
 
 ## Final Frontend Design
 
