@@ -58,7 +58,7 @@
 
 ## Prototype
 
-[Supported Browsers](https://github.com/TeraLogics/TotalBriecall/wiki/Supported-Browsers)
+[Application Prerequisites](https://github.com/TeraLogics/TotalBriecall/wiki/Application-Prerequisites)
 
 <a href="http://total-briecall.herokuapp.com/" target="_blank">Prototpe</a>
 
