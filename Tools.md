@@ -26,6 +26,8 @@ To achieve these goals, we user a variety of agile management tools (shown below
    - Enhances real-time team visibility into sprint tasking and status (for both development team and management)
    - Promotes accountability for task assignments 
 
+![Trello](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/Sprint Board (Day 2).png)
+
 ### [Github] (https://github.com/)
  - Overview
   - Web-based code repository manager
@@ -45,6 +47,8 @@ To achieve these goals, we user a variety of agile management tools (shown below
   - Makes code issues and improvements visible across the team
   - Enhances code reviews process to ensure coding standards are met
 
+![GitHub](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/github issues.png)
+
 ### [Slack] (https://slack.com)
  - Overview
   - Primary team chat application that works on three levels:  
@@ -60,7 +64,9 @@ To achieve these goals, we user a variety of agile management tools (shown below
   - Creates open or private channels for projects, groups and topics for the team to share, reducing lost or split communication 
   - Reduces dependency on emails
   - Connects via API to key services/tools in our development process (e.g. Google Apps, Trello, GitHub, TravisCI), creating a central location for viewing updates and status
-   
+ 
+![Slack](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/Slack.png)
+  
 ### [Invision] (http://www.invisionapp.com)
  - Overview 
   - Rapid prototyping tool for User Interfaces
@@ -71,3 +77,5 @@ To achieve these goals, we user a variety of agile management tools (shown below
   - Save time by testing designs without writing code
   - Users are immersed in the design by using their own devices
   - Gathers pinpoint feedback about UI features
+
+![InVision](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/Mockup Feedback from Users.png)
