@@ -14,7 +14,7 @@ These questions, along with various design and feedback sessions, helped drive t
 
 ## Ideation "Get Visual"
 
-We use [Invision](https://github.com/TeraLogics/TotalBriecall/wiki/tools#invision) to collect early feedback from users with mockups.
+When designing the prototype, the DT created visual mockups of the user interface to create an initial plan for displaying the dataset to users (human centered design “Get Visual”). The design considered how users would interact with the prototype, what devices they would access the data from (needed to be responsive and accessible from multiple devices), and how they currently do both of these things. One design goal was to ensure the prototype was intuitive and required no training or prior experience to use. User feedback was collected in the first sprint iteration, using the design review tool [Invision](https://github.com/TeraLogics/TotalBriecall/wiki/tools#invision). This influenced a simple, clean design approach which incorporated user feedback to refine how users access, view, and share the displayed data.  
 
 ![Mockups](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/Mockup Feedback from Users.png)
 
