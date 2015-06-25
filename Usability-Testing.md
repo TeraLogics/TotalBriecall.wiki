@@ -6,7 +6,7 @@ This wiki describes the plan for conducting usability testing during the develop
 
 The test users' responsibilities will be to attempt to complete a set of scenarios presented to them in as efficient and timely a manner as possible, and to provide feedback regarding the usability and acceptability of the user interface.  Test users are directed to provide honest opinions regarding the usability of the application through post-session questionnaires and feedback sessions.
 
-##Primary User Goals
+##User Goals
 
 The Total BrieCall usability test objectives are to enable users to:
  - Identify product recalls impacting their area 
@@ -17,31 +17,13 @@ The Total BrieCall usability test objectives are to enable users to:
 
 Test users are listed on the [User Feedback Group] (https://github.com/TeraLogics/TotalBriecall/wiki/User-Feedback-Group) wiki page.
 
-##Scenarios
-
-Test users will interact with the application and complete the following high-level scenarios.
-
-Go to the dev instance of the TotalBrieCall application and complete the scenarios.
-
- 1. Search for 1 product recall in Maryland that is a Cat I 
- 1. Find product information details for the recall, including description, ingredients, severity and manufacturer 
- 1. Share product recall information on Facebook
-
-###Post Testing Questions
-
-After completing the scenarios, test users provide feedback on their experience by answering the questions below.
-
- 1. What did you like about the application? 
- 1. Could you find what you were looking for?
- 1. If you could change one thing on the application, whether it is major or minor, what would it be? 
-
-## Pre-Development User Feedback
+##Pre-Development User Feedback
 
 The Agile team worked directly with end users to conduct interviews and elicit requirements. Development of user stories occurred after completion of the interviews. These stories were opened and tracked using our Trello backlog (as shown below). Interviews revealed that end users were primarily looking for an application that could quickly identify product recalls and associated recall details in their local areas, as well as share this information with friends and family. 
 
 ![Pre-Development User Feedback](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/User Feedback.png)
 
-## Mockup User Feedback
+##Mockup User Feedback
 
 After review of the user stories, the team worked to develop mockups of the prototype application. The team used an application called InVision to load and conduct user feedback sessions (as shown below). Users entered their feedback directly in to InVision, which helped the team manage and execute on their needs. 
 
@@ -49,7 +31,45 @@ Users offered various inputs on the look and feel of the application as well as 
 
 ![Mockup User Feedback](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/Mockup Feedback from Users.png)
 
-## Initial Prototype User Feedback
+##Test Scenarios
+
+###Round 1
+Test users will interact with the application and complete the following high-level scenarios.
+
+Go to the dev instance of the TotalBrieCall application and complete the scenarios.
+
+ 1. Search for 1 product recall in Maryland that is a Cat I 
+ 1. Find product information details for the recall, including description, ingredients, severity and manufacturer 
+
+###Round 2
+
+Test users will interact with the application and complete the following high-level scenarios.
+
+Go to the dev instance of the TotalBrieCall application and complete the scenarios.
+
+ 1. Search for 2 product recalls (active or terminated) that are Cat I or II
+ 1. Find product information details for the recall, including description, ingredients, severity and manufacturer 
+ 1. Share recall information for 1 product on Facebook or via email
+
+##Post Testing Questions
+
+After completing the scenarios, test users provide feedback on their experience by answering the questions below.
+
+###Round 1
+
+ 1. What did you like about the application? 
+ 1. Could you find what you were looking for?
+ 1. If you could change one thing on the application, whether it is major or minor, what would it be? 
+
+###Round 2
+
+ 1. What improved about the application since Round 1 of testing`? 
+ 1. Could you find what you were looking for?
+ 1. If you could still change one thing on the application, whether it is major or minor, what would it be? 
+
+##Usability Testing Feedback
+
+###Round 1
 
 Team conducted an initial round of usability testing with end users prior to the end of the first sprint iteration. Team captured the following feedback items from end users in Trello (as shown from the screenshot below).  This information was prioritized and planned for the second sprint iteration.
 
@@ -70,8 +90,14 @@ What did they want to change/improve?
 
 ![Initial Prototype User Feedback](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/mobile-usability-test.png)
 
-## Second Prototype User Feedback
+###Round 2
 
-FIX ME
+Team conducted a second round of usability testing with end users prior to the end of the second iteration. Team captured the following feedback items from end users in Trello.
 
-![Initial Prototype User Feedback](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/Mockup Feedback from Users.png)
+What did users feel improved since Round 1 testing?
+- XXX
+
+What did they still want to change or improve?
+- XXXX
+
+![Prototype Iteration 2](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/Working Prototype Iteration 2.png)
