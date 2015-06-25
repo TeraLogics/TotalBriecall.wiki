@@ -18,14 +18,4 @@ We use the Twitter Bootstrap grid layout to design responsive interfaces for des
 
 We targeted 3 types of users, desktop/laptop, tablet and mobile phone.  Our goal is to make the application adapt to each screen size and accept both mouse and touch inputs.
 
-### Desktop
-
-![Desktop](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/responsive-desktop.png)
-
-### Tablet
-
-![Tablet](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/responsive-tablet.png)
-
-### Phone
-
-![Phone](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/responsive-mobile.png)
+![Multiple screen sizes](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/responsive-design.jpg)
