@@ -6,7 +6,7 @@ This application has been tested with the latest versions of Chrome, Firefox, IE
 
 This application utilizes a number of external APIs to provide users with a robust and modern experience.  Although none of the APIs are required, and the site will attempt to gracefully handle the lack of them, the application works best when they are configured correctly.
 
-[Configurations](https://github.com/TeraLogics/TotalBriecall/wiki/Configuration)
+See [Configurations](https://github.com/TeraLogics/TotalBriecall/wiki/Configuration)
 
 ## Obtaining API Keys
 
