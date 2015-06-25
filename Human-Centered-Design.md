@@ -1,12 +1,12 @@
 ## Framing "Frame The Design"
 
-Beginning day one of the sprint, we worked with end users to frame out their problems and needs related to product recalls.  We iteratively worked through the scope of the issues to determine viable options by asking ourselves the questions below:
+Beginning day one of the sprint, we worked with end users to frame out their problems and needs related to product recalls.  We iteratively worked through the scope of the issues, created user stories and determined viable options by asking ourselves the questions below:
 
 1. How should we inform the population of defective products before they are consumed?
 2. How can we make various segments of population aware of defective products?
 3. How do we collect and centralize data about defective products and make it geographically localized to users?
 
-These questions, along with various design discussion, helped to drive the path we chose for the final solution.
+These questions, along with various design and feedback sessions, helped to drive the development of the final solution.
 
 ### User Stories 
 
