@@ -9,6 +9,8 @@ The design is based around the MVC (Model-View-Controller) design pattern, and u
 ## Model
 The model consist of data from two different sources, the API, and MongoDB.  The FoodRecall model wraps the FDA recall data directly. The FoodResult model is a wrapper around the FDA API search data, which flattens and removes some of the structure enforced by the FDA API. This is done so that the model purely contains information that is used by the views and the controllers. It contains both pagination data from the FDA API, and the result sets (recalls), that have been transformed into FoodRecall models.
 
+![Design](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/Models%20Diagram.png)
+
 ## Controller
 There are two main controllers in the application, the FoodRecalls controller and the Comments controller. The FoodRecalls controller retrieves FoodRecalls from the FDA API, while the Comments controller retrieves and creates Comments.
 
