@@ -32,7 +32,7 @@ Our overall development process is fairly simple. Design -> Prototype -> Impleme
 
 ### Version Control
 
-We use git for version control, primarily [GitHub](https://github.com) for this project. We initially set up a repository, made some basic commits, then branched out from our master into a development branch:
+We use git for version control, primarily [GitHub](https://github.com/TeraLogics/TotalBriecall/wiki/Tools#github) for this project. We initially set up a repository, made some basic commits, then branched out from our master into a development branch:
 
 ![Branches](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/branches.png)
 
@@ -44,16 +44,15 @@ Once our initial repository was set up and the branches were in place we began c
 
 These branches were hooked into our [Slack](http://slack.com) development channels, so our teams get notifications when commits are made.
 
-![Slack Integration](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/SlackIntegration.PNG)
+![Slack Integration](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/SlackIntegration.png)
 
-Along with general feature development, our developers are also responsible for writing unit tests and running them before committing code. If any unit tests fail they are responsible for resolving the issues, and rerunning the unit tests to ensure quality. The developers also work closely with the test teams to ensure that unit tests cover all test cases. Our test teams also assist in running unit tests, documenting output, running integration tests, and running load tests. Our CI processes are also kicked off when our branches are committed to. This CI process runs the unit tests on environments that look like our production environment. The test team is also responsible for validating builds, CI reports, and hand testing our staging environments.
+Along with general feature development, our developers are also responsible for writing unit tests and running them before committing code. If any unit tests fail they are responsible for resolving the issues, and rerunning the unit tests to ensure quality. The developers also work closely with the test teams to ensure that unit tests cover all test cases. Out test teams also assist in running unit tests, documenting output, running integration tests, and running load tests. Our CI processes are also kicked off when our branches are committed to. This CI process runs the unit tests on environments that look like our production environment. The test team is also responsible for validating builds, CI reports, and hand testing our staging environments.
 
 ### Code Reviews
 
 Part of our quality control process is code reviews. We do a couple different kinds of code reviews. If the change was a basic bug fix, another developer can review the code to make sure it follows our style guides, and that it doesn't have logic issues, or security issues. If the change is a larger change, or a feature addition, a small team including a few developers, an architect, and a designer review the code for a variety of issues such as: style, complexity, logic issues, security issues, and general requirement implementation.
 
 ![Code Review](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/Code%20Review%20Meeting.jpg)
-
 ### Code Climate
 
 Code Climate is a tool that we use during our development process to look at the quality of our code over time. You can see a more detailed view of what it does and how it works in the [Continuous Integration](https://github.com/TeraLogics/TotalBriecall/wiki/Continuous-Integration#code-climate) wiki page. Ultimately we use this tool to help our team identify pitfalls, and quality issues in our code. Our Testing/QC team is responsible for reviewing this content and reporting important issues.

@@ -41,7 +41,7 @@ _Note: Feel free to add any additional add-ons. We will cover this in more depth
 1. Click the 'Deploy' menu link at the top
 
 1. Select 'GitHub - Connect to GitHub' from the options   
-_Note: If you do not have a GitHub account, select 'Sign up' from the top right hand side of the page that loads. Once complete with the sign up, navigate back to the Heroku 'Deploy' page and select 'Connect to GitHub' option._
+_Note: If you do not have a [GitHub](https://github.com) account, select 'Sign up' from the top right hand side of the page that loads. Once complete with the sign up, navigate back to the Heroku 'Deploy' page and select 'Connect to GitHub' option._
 
 1. Click on the 'Connect to GitHub' button
 

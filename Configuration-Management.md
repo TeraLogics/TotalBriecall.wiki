@@ -30,7 +30,7 @@ In the diagram below, the steps are as follows ([Offical Documentation](https://
 1. Staging environment was forked to production (since one did not exist)
 1. Production configuration was updated
 1. The pipeline was created between staging and production
-1. Development received an update from from GitHub, and it was validated as working
+1. Development received an update from from [GitHub](https://github.com/TeraLogics/TotalBriecall/wiki/Tools#github), and it was validated as working
 1. Operations pushed the pipeline, which pushed development code to staging, and staging code to production
 
 ```

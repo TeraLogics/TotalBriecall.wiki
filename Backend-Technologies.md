@@ -42,7 +42,7 @@ http://expressjs.com/
 
 ## [Heroku](https://www.heroku.com/)
 
-Heroku is a leading PaaS solution allowing customers to focus on application development, not the infrastructure behind it. We use this as our PaaS solution. We chose it because of the many integration is has with other tools such as GitHub and Travis CI.
+Heroku is a leading PaaS solution allowing customers to focus on application development, not the infrastructure behind it. We use this as our PaaS solution. We chose it because of the many integration is has with other tools such as [GitHub](https://github.com/TeraLogics/TotalBriecall/wiki/Tools#github) and [Travis CI](https://github.com/TeraLogics/TotalBriecall/wiki/Backend-Technologies#travis-ci-open-source-hosted).
 
 https://www.heroku.com/
 
