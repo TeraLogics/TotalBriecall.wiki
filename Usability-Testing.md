@@ -47,9 +47,10 @@ Test users will interact with the application and complete the following high-le
 
 Go to the dev instance of the TotalBrieCall application and complete the scenarios.
 
- 1. Search for 2 product recalls (active or terminated) that are Cat I or II
+ 1. Identify 2 product recalls (active or terminated) in VA that are classified as 'Danger' or 'Warning'
  1. Find product information details for the recall, including description, ingredients, severity and manufacturer 
  1. Share recall information for 1 product on Facebook or via email
+ 1. Perform actions 1 and 2 on your cell phone
 
 ##Post Testing Questions
 
