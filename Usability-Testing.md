@@ -2,7 +2,7 @@
 
 ##Purpose
 
-This wiki describes the plan for conducting usability testing during the development of the Total BrieCall prototype application. The goal of usability testing is to identify potential design concerns and improve the efficiency, productivity, and overall user satisfaction of the application.
+This wiki page describes the plan for conducting usability testing during the development of the Total BrieCall prototype application. The goal of usability testing is to identify potential design concerns and improve the efficiency, productivity, and overall user satisfaction of the application.
 
 The test users' responsibilities will be to attempt to complete a set of scenarios presented to them in as efficient and timely a manner as possible, and to provide feedback regarding the usability and acceptability of the user interface.  Test users are directed to provide honest opinions regarding the usability of the application through post-session questionnaires and feedback sessions.
 
@@ -25,7 +25,7 @@ The Agile team worked directly with end users to conduct interviews and elicit r
 
 ##Mockup User Feedback
 
-After review of the user stories, the team worked to develop mockups of the prototype application. The team used an application called InVision to load and conduct user feedback sessions (as shown below). Users entered their feedback directly in to InVision, which helped the team manage and execute on their needs. 
+After review of the user stories, the team worked to develop mockups of the prototype application. The team used an application called InVision to load and conduct user feedback sessions (as shown below). Users entered their feedback directly in to InVision, which helped the team manage and execute on the identified needs. 
 
 Users offered various inputs on the look and feel of the application as well as other potential functionality the team could include.
 
