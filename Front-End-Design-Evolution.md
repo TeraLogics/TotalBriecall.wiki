@@ -16,6 +16,8 @@
 
 ![Frontend In-Development](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/frontend-evolution-cards.png)
 
+![Frontend In-Development](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/frontend-evolution-development-recall.png)
+
 ## Final Frontend Design
 
 Fix Me
