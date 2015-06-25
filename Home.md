@@ -64,6 +64,8 @@
 
 ## License
 
+Fill me in
+
 ## Sprint Closing & Retrospective Meetings
 
 [Sprint Closing Meetings] (https://github.com/TeraLogics/TotalBriecall/wiki/Sprint-Closing-&-Retrospective-Documentation#sprint-closing-meetings)
