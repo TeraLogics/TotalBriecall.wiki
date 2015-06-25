@@ -10,9 +10,9 @@ Primary goals/objectives for using the Agile development framework at TeraLogics
 - Focus on speed of delivery
 - Provide openness and visibility to customers/internal stakeholders
 - Remove impediments in a prioritized and systematic manner
-- Improve employee satisfaction by empowering employees and by promoting self-management, team communication, learning, and value-building
+- Improve employee satisfaction by empowering employees and promoting self-management, team communication, learning, and value-building
 
-To achieve these goals, we user a variety of agile management tools (shown below) to help streamline delivery.
+To achieve these goals, we user a variety of agile management tools (shown below) to streamline delivery.
 
 ### [Trello] (https://trello.com)
  - Overview
