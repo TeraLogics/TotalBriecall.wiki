@@ -1,50 +1,107 @@
-# Overview
+## Overview
 
 This document shows how the backend design of the Total Briecall project  evolved during development and testing.
 
-# Phase 1: Concept
+### Pre-sprint Planning
 
 During the pre-planning meeting, we decided what type of product to build based on the FDA data that was available, and user feedback about issues with that data.
 We wanted to enable less-savvy users easier access to food recalls that affect them by speeding up the navigation and comprehension of the data.
 
 After some initial data mining and analysis of the provided openFDA dataset, we decided to create e a simple Node web server
-to serve pages, consisting of ejs templates, and provide our own API. The api would fetch data from the openFDA's api
+to serve pages, consisting of ejs templates, and provide our own API. We decided to use Node because it's fast, efficient, and using
+server-side javascript would allow our team to work mainly in one language. The api would fetch data from the openFDA's api
 using more user-friendly inputs and transform it to have more user-friendly outputs. We realized that the dataset was inconsistent
 in it's structure since each text field had no prescribed format. We also realized that some data was wrong or duplicated. All of
 this would mean that we needed to work on strategies to normalize the data for the user to both request and view.
 
-Based on user feedback, we found that localizing results to the user's state would help with data comprehension.  We desired to have geolocation-aware features to assist users in determining geographically close recalls, so all
-calls would need to be aware of the user's location. Basic user preference saving would allow for additional user-friendly features,
-so a backend store would be needed.
+Based on user feedback, we found that localizing results to the user's state would help with data comprehension. We desired to have
+geolocation-aware features to assist users in determining geographically close recalls, so all calls would need to be aware of the
+user's location. Basic user preference saving would allow for additional user-friendly features, so a backend store would be needed.
 
 The original thought was to use PostgreSQL for various reasons, but since it was harder to integrate with Node's passport module
 compared to Mongo and most of the features Postgres provides are unnecessary for this scale project, we chose to use Mongo as the store.
 
-There was some initial discussion about crawling and caching the openFDA's dataset to allow for more powerful querying, but given our
-desired features and the limited scale of the project, it would not be necessary to do any caching locally. This did limit us on either
-specific features we wanted to provide or potentially the speed at which we could provide them, but it was determined that we had enough
-to implement the core of what we wanted, and others could be done with simple workarounds. The only caveat was a potential api query
-limit imposed by openFDA. We requested a designated api key to help alleviate this issue.
+There was some initial discussion about crawling and caching the openFDA's dataset to allow for more powerful querying. This was
+predominately driven by limitations of the openFDA's API, as the API did not allow for simple data operations like sorting. Users
+generally want to sort recalls by the most recent data and to have their data returned in a predictable order. Given our desired
+features and the limited scale of the project, it would not be necessary to do any caching locally and we agreed it was against
+the spirit of the RFQ requirements to cache all the data and make calls to our local API only instead of to the FDA API, despite
+it's flaws.This did limit us on either specific features we wanted to provide or potentially the speed at which we could provide
+them, but it was determined that we had enough to implement the core of what we wanted and others could be done with simple
+workarounds. The only caveat was a potential api query limit imposed by openFDA. We requested a designated api key to help alleviate
+this issue.
 
-# Phase 2: Sprint 1 Planning
+We also decided to integrate social features, like sharing to Facebook and comments, to allow users to notify their social circles
+about important recall notices and to improve the data's content by providing supplemental, crowd sourced data.
+
+### Sprint 1
 
 After getting more of the design for the rest of the site planned, the overall structure of the backend was unchanged. Basic routes
-and data structures were discussed and planned for implementation based on UI requirements.
+and data structures were discussed and planned for implementation based on UI requirements. We agreed that using a layered approach
+was best, so routes would call controllers which would in turn call an adapter to fetch the data from the openFDA's API. This approach
+allowed for compartmentalization of logic, which allowed for easier development, integration, and testing - including unit tests and
+code coverage tools.
 
-# Phase 3: Sprint 1 Development
-
-During development, more inconsistencies and issues were discovered with the dataset. Specifically, a key issue was found and raised:
+During development, more inconsistencies and issues were discovered with the dataset. The field "recall_number" was supposed to
+be unique and filterable. Data mining showed that there were duplicates in the dataset. We would have to de-duplicate them if the user
+requested a recall by a specific id. However, a key issue was found and raised:
 
 **Querying openFDA's api for a specific recall id came back as no results found.**
 
-This meant that several planned features that targeted a specific recall may not be feasible. A request was sent to openFDA for a
-potential workaround or bug fix. In the event that no response or fix was to be had, discussions lead back to the possibility of caching
-the entire dataset so that we could query the data we needed. This decision was delayed until the next sprint in the hopes a response
-would be forthcoming.
-
-# Phase 4: Sprint 1 Integration
+The "recall_number" column never returns matching data. It should also be noted that the openFDA's dataset does include a "@id" column,
+which is actually unique unlike "recall_number", but that column resulted in an error when attempting to pass it to the api. This meant
+that several planned features that targeted a specific recall may not be feasible. A request was sent to openFDA for a potential workaround
+or bug fix. In the event that no response or fix was to be had, discussions lead back to the possibility of caching the entire dataset
+so that we could query the data we needed. This decision was delayed until the next sprint in the hopes a response would be forthcoming.
 
 Integration with the UI required some inputs to the api to be changed to allow for more dynamic control over data being retrieved. The
 results were also formatted (originally just returning the recall data directly from openFDA) to remove unnecessary data and to add
 data that provides easier access on the client side to data (i.e. affected states for a recall called out specifically instead of in
 the distribution field). More routes were also added to allow for more generalized user information that was still deemed helpful.
+
+We decided to allow targeted filtering from the user with regards to common allergies. For example, if a user had a peanut allergy and
+drank milk, they would want to see nut-related recalls over dairy-related recalls over all other recalls. This meant using more data
+mining techniques to create generalized categories that would match common keywords used in the reason for recall or the product
+description.
+
+### Sprint 2
+
+Since we did not receive any updates for how to query based on a specific recall number, we decided to create a reliable method
+ourselves to fetch back details for a recall. The implementation for the id encoding was based around data mining to determine by
+filtering on other fields what would produce a small dataset from which we could match the recall number ourselves and return that
+specific record. We wanted to keep the encoding as small as possible as it would show up in the user's address bar and any links
+to that recall's details page. During testing, we found that some encoded ids would result in 500 errors from the openFDA's api.
+The erroring recalls contained characters (like an apostrophe) that the api was rejecting. This required us to create a new
+algorithm for the encoding method to again reliably return a string that would semi-uniquely identify a recall by it's properties
+but it would exclude anything that breaks the openFDA's API. Again, the goal was to keep the encoded data string as short as possible
+while maintaining high enough accuracy during filtering from the openFDA's API.
+
+The encoded ids returned to uniquely identify a string were causing issues with invalid characters when using them as selectors in the UI.
+The openFDA uses a unique id (presumably their database identifier, noted as "@id" above) that was unusable for querying, but could be
+used in the ui as a UUID. The data, which had previously been extracted before the data was handed to the user, was readded under a new
+field.
+
+Based on user feedback, we decided to add images to our results. The plan entailed Google Image Searching the product description and
+returning the top result. While a potentially powerful tool, the accuracy of the images was not something we could reliably program in
+to the product. Using the product description or the recalling firm's name yielded completely unrelated results. Additionally, we
+discovered there may be copyright or hot-linking issues with fetching results directly from Google. Since we already had some categories
+built in for targeting allergens, we decided to expand this to be a much broader and more generic search to cover all types of foods. This
+would allow us to get a small number of categories that we could serve generic images for instead of targeted, per product images. In the
+future, we would potentially want a specific target image, but would probably want to store and serve that image from our own dataset.
+Now that the categories could be matched to products, we also wanted a ranking of the category match. We determined that a simple algorithm
+to match the reason for recall or product description, with the former being weighted higher as well as earlier position in the given field's
+data string. This allowed us to generate a weighting system to order the categories and allow for slightly higher accuracy with displaying
+an image for the product.
+
+We wanted to expand our social integration to beyond Facebook sharing, and decided to add options for email and direct url linking.
+
+With the advent of comments, we realized that our controllers directly accessing our adapters were going to lead to code duplication and
+additional complexity. A data abstraction layer was added to counter this.
+
+During development, we realized that adding third party keys directly to the code base was not only a security issue, but it also didn't allow
+for easy configuration of a new instantiation of the product. We ripped out the old keys and added them all as environment variables in
+Heroku to allow each instance to have configurable settings.
+
+<!--
+TODO: @harwood - need to discuss issues with travis ci and apidoc
+-->
