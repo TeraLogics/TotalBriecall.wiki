@@ -6,7 +6,7 @@
 
 ![Mockups](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/Mockups Full Set.png)
 
-![Mockups](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/frontend-evolution-mockups)
+![Mockups](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/frontend-evolution-mockups.png)
 
 ## Initial Working Prototype
 
