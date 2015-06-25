@@ -8,6 +8,6 @@ Below are the sprint closing documents discussed with the team at the end of eac
 
 ##Sprint Retrospective
 
-Below is the sprint retrospective briefing discussed with the team after the end of the sprint. The retrospective allowed the team to voice what worked well, what didn't work well and what changes they would like to incorporate into our agile development process going forward.
+Below is the sprint retrospective briefing discussed with the team after the end of the sprint. The retrospective allows the team to voice what worked well, what didn't work well and what changes they would like to incorporate into our agile development process going forward.
 
 [Sprint Retrospective] 
