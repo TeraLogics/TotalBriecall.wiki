@@ -4,7 +4,7 @@ Below are the sprint closing documents discussed with the team at the end of eac
 
 [Sprint Closing - Iteration #1] (https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/docs/Total Briecall Sprint Iteration 1 Closing_062315.pdf)
 
-[Sprint Closing - Iteration #2] 
+[Sprint Closing - Iteration #2] (https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/docs/Total Briecall Sprint Iteration 2 Closing_062515.pdf) 
 
 ##Sprint Retrospective
 
