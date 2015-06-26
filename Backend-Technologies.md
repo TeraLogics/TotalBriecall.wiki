@@ -1,6 +1,6 @@
 ## [Apidoc.js](http://apidocjs.com/ ) _(Open Source)_
 
-Apidoc.js is an API documentation framework that uses JSDoc standards to dynamically generate API documentation. We use this as a bost build step to dynamically generate API documentation.
+Apidoc.js is an API documentation framework that uses JSDoc standards to dynamically generate API documentation. We use this as a post build step to dynamically generate API documentation.
 
 http://apidocjs.com/
 
@@ -30,7 +30,7 @@ https://codeclimate.com/
 
 ## [David](https://david-dm.org/) _(Publicly Available)_
 
-David is a dependency manager. It keeps track of our Node.js dependencies and watches for newer versions. We use this to keep aware of updates to our dependencies, so we can have the latest features and security updates.
+David is a dependency manager. It keeps track of our Node.js dependencies and watches for newer versions. We use this to keep aware of updates to our dependencies so we can have the latest features and security updates.
 
 https://david-dm.org/
 
@@ -42,13 +42,13 @@ http://expressjs.com/
 
 ## [Heroku](https://www.heroku.com/)
 
-Heroku is a leading PaaS solution allowing customers to focus on application development, not the infrastructure behind it. We use this as our PaaS solution. We chose it because of the many integration is has with other tools such as [GitHub](https://github.com/TeraLogics/TotalBriecall/wiki/Tools#github) and [Travis CI](https://github.com/TeraLogics/TotalBriecall/wiki/Backend-Technologies#travis-ci-open-source-hosted).
+Heroku is a leading PaaS solution allowing customers to focus on application development, not the infrastructure behind it. We use this as our PaaS solution. We chose it because of its easy integration with other tools, such as [GitHub](https://github.com/TeraLogics/TotalBriecall/wiki/Tools#github) and [Travis CI](https://github.com/TeraLogics/TotalBriecall/wiki/Backend-Technologies#travis-ci-open-source-hosted).
 
 https://www.heroku.com/
 
 ## [Mocha](http://mochajs.org/) _(Open Source)_
 
-Mocha is a feature-rich JavaScript test framework running on node.js and the browser, making asynchronous testing simple. We use this is a core of our unit testing framework.
+Mocha is a feature-rich JavaScript test framework running on node.js and the browser, making asynchronous testing simple. We use this as a core of our unit testing framework.
 
 http://mochajs.org/
 
@@ -60,13 +60,13 @@ https://www.mongodb.org/
 
 ## [New Relic](http://newrelic.com/) _(Paid)_
 
-New Relic is a software/system analytics and data collection platform which provides real-time and historical data about your software an system. We use this as a piece of our [Continuous Monitoring](https://github.com/TeraLogics/TotalBriecall/wiki/Continuous-Monitoring) solution.
+New Relic is a software/system analytics and data collection platform which provides real-time and historical data about your software and system. We use this as a piece of our [Continuous Monitoring](https://github.com/TeraLogics/TotalBriecall/wiki/Continuous-Monitoring) solution.
 
 http://newrelic.com/
 
 ## [Node.js](https://nodejs.org/) _(Open Source)_
 
-Node.js is a platform built on Chrome's JavaScript runtime for easily building fast, scalable network applications. Node.js uses an event-driven, non-blocking I/O model that makes it lightweight and efficient, perfect for data-intensive real-time applications that run across distributed devices. We use this as our primary application container.
+Node.js is a platform built on Chrome's JavaScript runtime for easily building fast, scalable network applications. Node.js uses an event-driven, non-blocking I/O model that makes it lightweight and efficient - perfect for data-intensive, real-time applications that run across distributed devices. This is used as our primary application container.
 
 https://nodejs.org/
 
@@ -78,13 +78,13 @@ https://www.pingdom.com/
 
 ## [Sinon](http://sinonjs.org/) _(Open Source)_
 
-Sinon is a library that provides standalone test spies, stubs and mocks for JavaScript. We use it to help mock objects in our unit tests.
+Sinon is a library that provides standalone test spies, stubs, and mocks for JavaScript. We use it to help mock objects in our unit tests.
 
 http://sinonjs.org/
 
 ## [StatusPage.io](https://www.statuspage.io/) _(Paid)_
 
-StatusPage.io is a tool which allows our customer to see an externally hosted status page for the overall health of our site. 'Is the site up?' is the question this solution answers. It provides an easy way for user to get notified of downtime, and a platform for operations to communicate with simple statuses. We use this as a piece of our [Continuous Monitoring](https://github.com/TeraLogics/TotalBriecall/wiki/Continuous-Monitoring) solution.
+StatusPage.io is a tool which allows our customer to see an externally hosted status page for the overall health of our site. 'Is the site up?' is the question this solution answers. It provides an easy way for users to get notifications of downtime and a platform for operations to communicate with simple statuses. We use this as a piece of our [Continuous Monitoring](https://github.com/TeraLogics/TotalBriecall/wiki/Continuous-Monitoring) solution.
 
 https://www.statuspage.io/
 
@@ -96,12 +96,12 @@ https://github.com/visionmedia/supertest
 
 ## [Travis CI](https://travis-ci.org/) _(Open Source Hosted)_
 
-Travis Ci is a hosted continuous integration platform designed to help open source project test their code. We use Travis CI as our continuous integration solution. It also has many other integration which is nice too.
+Travis CI is a hosted continuous integration platform designed to help open source projects test their code. We use Travis CI as our continuous integration solution. It also has other integration which is nice too.
 
 https://travis-ci.org/
 
 ## [Underscore](http://underscorejs.org/) _(Open Source)_
 
-Underscore is a JavaScript library that provides a many useful functional programming helpers without extending any built-in objects. We use this as a core piece of our application for general purpose collection iteration and object manipulation.
+Underscore is a JavaScript library that provides many useful, functional programming helpers without extending any built-in objects. We use this as a core piece of our application for general purpose, collection, iteration, and object manipulation.
 
 http://underscorejs.org/
