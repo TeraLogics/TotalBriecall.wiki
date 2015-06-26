@@ -1,4 +1,12 @@
-# Step by step deployment instructions for [Heroku](http://www.heroku.com):
+# Step by step deployment instructions for [Total Briecall](http://www.totalbriecall.com):
+
+1. Navigate to [GitHub](https://github.com/TeraLogics/TotalBriecall)
+1. Scroll to the README section and click the 'Deploy to Heroku' button _Note: If you do not have a Heroku account you may need to create one at this point. See [Login / Create Account]() for further instructions_
+1. Fill in the App Name field _This is optional_
+1. Scroll down to the Config Variable section
+ 1. If you have a New Relic API key enter it now. If you do not you can create the application and add a key later, however your application will not be continuously monitored.
+ 1. Fill in the USPS_USER field with your USPS API key. _Note: If you do not have a USPS API key follow the instructions in the [link]()_
+ 1. If you have a New Relic API key enter it now. If you do not you can create the application and add a key later, however your application will not be continuously monitored.
 
 ## Login / Create Account
 
