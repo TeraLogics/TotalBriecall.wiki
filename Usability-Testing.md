@@ -91,10 +91,19 @@ The team conducted an initial round of usability testing with end users prior to
 
 The team conducted a second round of usability testing with end users prior to the end of the second iteration. Team captured the following feedback items from end users in Trello.
 
-##### What did users feel improved since Round 1 testing?
-- XXX
+##### What improved since Round 1 testing?
+- Page responds nicely when resizing in the browser window
+- Application tour is a great idea, very helpful for understanding the application 
+- Sharing feature for email, Facebook is great
+- Mobile site UI was clean, easy to understand
 
-##### What did they still want to change or improve?
-- XXXX
+##### What did users still want to change or improve?
+- Consistent fonts/text on info pages
+- Search/filter capability to filter cards down on landing page
+- Email sharing should be formatted to replace the '+' with spaces
+- Sharing error message popped up when attempting to share via Facebook
+- Ability to specify location for recall results
+- “Show comments" link did not work on detail page
+- Information page has the menu overlapped on the map so it was not easy to see
 
 ![Prototype Iteration 2](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/Working Prototype Iteration 2.png)
