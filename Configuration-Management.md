@@ -2,7 +2,7 @@
 
 _Looking for the application [configuration](https://github.com/TeraLogics/TotalBriecall/wiki/Configuration)?_
 
-Configuration Management tasks are greatly reduced because Total Briecall uses a PaaS solution (Heroku).
+Using a PaaS solution (Heroku) has greatly reduced the configuration Management tasks for Total Briecall.
 
 Other than what application is on the machine, the actual configuration of the OS instance does not matter as it is completely managed by the PaaS solution.  Because of this the only configuration we are responsible for is the configuration and management of our actual application code and application dependencies.
 
@@ -10,7 +10,7 @@ When using a NodeJS solution, the dependencies are managed via a combination of 
 
 ### Configuration Environments
 
-As for actual application configuration values, such as connection strings, they are managed by Heroku.  When an NodeJS application is deployed, its settings are configured in the Configuration Variables section of the app. Once those settings are set, they apply to any instances (Dynos) that are running the application.  Since configuration Management is bound at the application level it becomes very easy to maintain as all Dynos running that application because they will all automatically receive the same configuration.
+As for actual application configuration values, such as connection strings, they are managed by Heroku.  When an NodeJS application is deployed, its settings are configured in the Configuration Variables section of the app. Once those settings are set, they apply to any instances (Dynos) that are running the application.  Since Configuration Management is bound at the application level it becomes very easy to maintain as all Dynos running that application because they will all automatically receive the same configuration.
 
 Configuration variables can either be set via the interface or via the Heroku Toolbelt CLI command:
 
@@ -20,7 +20,7 @@ Configuration variables can either be set via the interface or via the Heroku To
 
 ### Heroku Pipelining
 
-Heroku also has a beta functionality out that allows the pipelining of applications from one environment to another.  It allows operations and development teams so fork running instances, create downstream pipelines, push changes to the upstream, test, and then push those finalized changes down the pipeline from environment to environment.
+Heroku also has a beta functionality that allows the pipelining of applications from one environment to another.  This allows operations and development teams so fork running instances, create downstream pipelines, push changes to the upstream, test, and then push those finalized changes down the pipeline from environment to environment.
 
 In the diagram below, the steps are as follows ([Offical Documentation](https://blog.heroku.com/archives/2013/7/10/heroku-pipelines-beta)):
 
