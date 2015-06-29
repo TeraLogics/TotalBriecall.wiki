@@ -17,14 +17,14 @@ We use [Pingdom](https://www.pingdom.com/), [New Relic](http://newrelic.com/), a
 These tools integrate with [Heroku](http://www.heroku.com) and with the actual code to report issues to our devops team.
 
 ## [New Relic](http://newrelic.com/)
-This tool monitors the internals of our application providing in depth analysis of our NodeJS processes for all of our applications and provides a dashboard to monitor key metrics.
+This tool monitors the internals of our application providing in-depth analysis of our NodeJS processes for all of our applications and provides a dashboard to monitor key metrics.
 
 ![Apps](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/NewRelicApps.png)
 ![Dashboard](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/NewRelicOverview.png)
 
 ### Error Reporting
 
-[New Relic](http://newrelic.com/) reports any errors that are produced in the code which help our teams to identify issues as they happen and provide state information so the errors are easy to troubleshoot, fix, unit test, run through the [CI]() system, and ultimately deploy automatically.
+[New Relic](http://newrelic.com/) reports any errors that are produced in the code which help our teams to identify issues as they happen and provide state information so the errors are easy to troubleshoot, fix, unit test, run through the [CI](Continuous-Integration) system, and ultimately deploy automatically.
 
 ![Error Events](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/NewRelicErrors.png)
 
