@@ -21,7 +21,7 @@ _Note: You will need an active credit card associated with your account to save 
 
 ## Enabling CI ([Continuous Integration](https://travis-ci.org/TeraLogics/TotalBriecall))
 
-_Note: You must be an administrator of the GitHub repository in order to configure this feature._
+_Note: You must be an administrator of the GitHub repository in order to configure this feature, and this application must also be hooked to a GitHub repository._
 
 1. Click on 'Personal Apps' in the left hand menu
 1. Click on your application (ex 'total-briecall-example')
