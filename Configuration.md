@@ -21,7 +21,6 @@ This table indicates in what version each of these deprecated settings will be r
 * `PORT` - The port to listen on. (**default** = `5000`)
 * `SECRET` - The secret to use for encryption. (**default** = `foobarbaz`)
 * `SESSIONLENGTH` - The session length in milliseconds. (**default** = `3600000`)
-* `USPS_USER` - The username for the USPS API.
 * `OPENFDA_KEY` - The OpenFDA API key.
 
 # Editing the configuration

@@ -16,10 +16,6 @@ Below are instructions for obtaining API keys for each external service used by 
 
 Fill me in!
 
-### USPS
-
-Fill me in!
-
 ### Facebook
 
 Fill me in!
