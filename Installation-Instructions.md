@@ -5,7 +5,7 @@
 1. Fill in the App Name field (_This is optional_).
 1. Scroll down to the Config Variable section.
  1. If you have a Facebook App ID enter it in the `FACEBOOK_APPID` field. If you do not have one, you can deploy the application and add your app id later. Your application will not have direct Facebook sharing integration until this is configured. Follow the link for instructions on [Creating a Facebook Application Id](https://github.com/TeraLogics/TotalBriecall/wiki/Installation-Instructions#facebook-app-id).
- 1. If you have an OpenFDA API key enter it into the `OPENFDA_APIKEY` field. If you do not have an OpenFDA API key, you can still deploy the application and add an API key later. This key is not required, but if it is supplied the OpenFDA API will allow more request per minute and total requests per day.
+ 1. If you have an OpenFDA API key enter it into the `OPENFDA_APIKEY` field. If you do not have an OpenFDA API key, you can still deploy the application and add an API key later. This key is not required, but if it is supplied the OpenFDA API will allow more request per minute and total requests per day. Follow the link for instructions on [Getting an OpenFDA API Key](https://github.com/TeraLogics/TotalBriecall/wiki/Installation-Instructions#open-fda-api-key).
  1. If you have a [StatusPage.io](https://github.com/TeraLogics/TotalBriecall/wiki/Backend-Technologies#statuspageio-paid) status page, go ahead and enter the url in the `STATUS_PAGE_IO_URL` configuration variable. If you do not supply this, there will not be an externally available status page for your application. This integration is not required, but is a nicety for your users.
 1. Click the 'Deploy for Free' button.
 
