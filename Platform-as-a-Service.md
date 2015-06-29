@@ -1,4 +1,4 @@
-# Saving [Chedda](http://www.urbandictionary.com/define.php?term=chedda&defid=131084) with Platform as a Service
+# Saving Chedda with Platform as a Service
 
 ## Defining PaaS
 
@@ -19,4 +19,3 @@ The answer quickly became clear. We didn't have the time to set up a complicated
 [Heroku](https://www.heroku.com/) is the definition of PaaS, and one of the leading providers of PaaS especially when it comes to developing and deploying applications written with Node.js. This is one of the reasons why we chose this solution over other PaaS and IaaS providers. We could have gone with Amazon Web Services (AWS), but it was almost too much for what we needed and Amazon can be fairly expensive.  We could also have gone with Google App Engine but it had the same issues.  We wanted something simple enough that had easy integration with [GitHub](https://github.com/TeraLogics/TotalBriecall/wiki/Tools#github), [MongoDB](https://github.com/TeraLogics/TotalBriecall/wiki/backend-technologies#mongodb-open-source), and [Travis CI](https://github.com/TeraLogics/TotalBriecall/wiki/backend-technologies#travis-ci-open-source-hosted). When it comes to AWS and Google, those kinds of configurations are not as simple and straight forward to set up, but with Heroku they were as easy as clicking a button.
 
 Setup was simple with Heroku: Sign in, create an app, add services, attach it to GitHub and deploy. Heroku makes scaling our application easy. With a single command we could spin up as many instances as the project would require. Heroku also makes it easy to set up a deployment pipeline so that we can push code down stream to production as it is validated and tested. Overall our experience with Heroku has been great.
-
