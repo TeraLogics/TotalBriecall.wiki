@@ -1,7 +1,7 @@
 # Step by step deployment instructions for [Total Briecall](http://www.totalbriecall.com):
 
 1. Navigate to [GitHub](https://github.com/TeraLogics/TotalBriecall).
-1. Scroll to the README section and click the 'Deploy to Heroku' button _Note: If you do not have a Heroku account you may need to create one at this point. See [Login / Create Account]() for further instructions_.
+1. Scroll to the README section and click the 'Deploy to Heroku' button _Note: If you do not have a Heroku account you may need to create one at this point. See [Login / Create Account](https://github.com/TeraLogics/TotalBriecall/wiki/Installation-Instructions#login--create-account) for further instructions_.
 1. Fill in the App Name field (_This is optional_).
 1. Scroll down to the Config Variable section.
  1. If you have a [New Relic](https://github.com/TeraLogics/TotalBriecall/wiki/Backend-Technologies#new-relic-paid) API key enter it into the `NEWRELIC_KEY` configuration variable. If you do not have one, you can deploy the application and add a key later, however your application will not be continuously monitored and analytics will not be available until this is complete.
