@@ -1,12 +1,15 @@
 # Step by step deployment instructions for [Total Briecall](http://www.totalbriecall.com):
 
-1. Navigate to [GitHub](https://github.com/TeraLogics/TotalBriecall)
-1. Scroll to the README section and click the 'Deploy to Heroku' button _Note: If you do not have a Heroku account you may need to create one at this point. See [Login / Create Account]() for further instructions_
-1. Fill in the App Name field _This is optional_
-1. Scroll down to the Config Variable section
- 1. If you have a New Relic API key enter it now. If you do not you can create the application and add a key later, however your application will not be continuously monitored.
- 1. Fill in the USPS_USER field with your USPS API key. _Note: If you do not have a USPS API key follow the instructions in the [link]()_
- 1. If you have a New Relic API key enter it now. If you do not you can create the application and add a key later, however your application will not be continuously monitored.
+1. Navigate to [GitHub](https://github.com/TeraLogics/TotalBriecall).
+1. Scroll to the README section and click the 'Deploy to Heroku' button _Note: If you do not have a Heroku account you may need to create one at this point. See [Login / Create Account]() for further instructions_.
+1. Fill in the App Name field (_This is optional_).
+1. Scroll down to the Config Variable section.
+ 1. If you have a [New Relic](https://github.com/TeraLogics/TotalBriecall/wiki/Backend-Technologies#new-relic-paid) API key enter it into the `NEWRELIC_KEY` configuration variable. If you do not have one, you can deploy the application and add a key later, however your application will not be continuously monitored and analytics will not be available until this is complete.
+ 1. Fill in the `USPS_USER` field with your USPS API key. _Note: If you do not have a USPS API key follow the instructions to [create one]().
+ 1. If you have a Facebook App ID enter it in the `FACEBOOK_APPID` field. If you do not have one, you can deploy the application and add your app id later. Your application will not have direct Facebook sharing integration until this is configured.
+ 1. If you have an OpenFDA API key enter it into the `OPENFDA_APIKEY` field. If you do not have an OpenFDA API key, you can still deploy the application and add an API key later. This key is not required, but if it is supplied the OpenFDA API will allow more request per minute and total requests per day.
+ 1. If you have a [StatusPage.io](https://github.com/TeraLogics/TotalBriecall/wiki/Backend-Technologies#statuspageio-paid) status page, go ahead and enter the url in the `STATUS_PAGE_IO_URL` configuration variable. If you do not supply this, there will not be an externally available status page for your application. This integration is not required, but is a nicety for your users.
+1. Click the 'Deploy for Free' button.
 
 ## Login / Create Account
 
