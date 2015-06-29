@@ -1,5 +1,3 @@
-# Test Cases
-
 # Test Tools
 
 The NodeJS community has several tools for unit testing, performance testing, and integration testing.
@@ -28,6 +26,8 @@ Our custom `.travis.yml` file is configured to tell [Travis CI](https://travis-c
 
 We provided our [Heroku](http://heroku.com) information so that once our build passed, test results could be passed on so an automated deployment decision could be made by [Heroku](http://heroku.com)  based on the passing score of our tests. As long as all of our unit tests pass, [Heroku](http://heroku.com) will go ahead and deploy our code to the live running instances.
 
+Additionally, we included JSHint in the CI process such that failure to conform to the standards defined in our JSHint configuration would also cause a build to fail.
+
 We also decided to integrate [Slack](https://slack.com/), which our team uses for communication, so that the team gets notified when a build passes or fails.
 
 Lastly, our build process also includes generation of a code coverage report and submission of that report to [Coveralls](https://coveralls.io/). See below for more details.
@@ -50,7 +50,7 @@ It also generates a badge image that shows whether or not the build is passing o
 
 ![Istanbul Results](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/CoverageSummary.png)
 
-It generates a file (`.lconv`) that is a global format for coverage results and can be imported into many different tools for analysis. [Istanbul](https://gotwarlost.github.io/istanbul/) can also generate an HTML report, but we use the `.lconv` file and submit it to [Coveralls](https://coveralls.io/) because their interface is public, is easier to use, and provides additional functionality.
+It generates a file (`.lcov`) that is a global format for coverage results and can be imported into many different tools for analysis. [Istanbul](https://gotwarlost.github.io/istanbul/) can also generate an HTML report, but we use the `.lcov` file and submit it to [Coveralls](https://coveralls.io/) because their interface is public, is easier to use, and provides additional functionality.
 
 ### [Coveralls](https://coveralls.io/)
 
