@@ -67,3 +67,14 @@ Facebook will then show you some more integration information, which you also do
 
 Go to your app's [Developer Dashboard](https://developers.facebook.com/apps/). At the top will be a window with 'App ID'. Use that ID in your Heroku configuration under the key 'FACEBOOK_APPID'.
 ![App Dashboard](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/fbdev-app-dash.jpg)
+
+## Open FDA API Key
+
+1. Visit https://open.fda.gov
+1. Click on the API Basics link
+1. Scroll down to the 'Your API Key' section
+1. Enter you email address
+1. Click the 'Get API Key' button
+1. Copy the API key and put it in the application's configuration variable named `OPENFDA_KEY`
+
+![OpenFDA API Key](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/openfda-api-key.gif)
