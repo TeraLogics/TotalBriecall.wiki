@@ -9,6 +9,8 @@
  1. If you have a [StatusPage.io](https://github.com/TeraLogics/TotalBriecall/wiki/Backend-Technologies#statuspageio-paid) status page, go ahead and enter the url in the `STATUS_PAGE_IO_URL` configuration variable. If you do not supply this, there will not be an externally available status page for your application. This integration is not required, but is a nicety for your users.
 1. Click the 'Deploy for Free' button.
 
+To modify any additional configuration values see [Configuration Settings](https://github.com/TeraLogics/TotalBriecall/wiki/Configuration#configuration-settings)
+
 ## Login / Create Account
 
 1. Open a browser and navigate to [Heroku](https://id.heroku.com/login)
@@ -18,55 +20,6 @@ _Note: If you do not have a Heroku account, then select the Sign up option at th
 
 1. Click the 'Log In' button   
 _Note: You will need an active credit card associated with your account to save add-ons to the application. To do this, click your user name from the top of the left menu and select "Manage Account." On the page that loads, select "Billing" and follow the steps to add a credit card.  No charges to your card will result from this process. The card is required simply to proceed._
-
-## Create your application
-
-1. From the daskboard view, click on 'Personal Apps' in the left hand menu
-
-1. Click the '+' button on the top right of the page
-
-1. Name your app, and select a region, then click 'Create App'
-
-1. Click Resources
-
-1. Click the '+ next to the "Find more add-ons" to expand a search option. Type 'mongo' in the search box
-
-1. Select the 'MongoLab' add-on from the list 
-
-1. Click Save  
-
-_Note: Be sure to go to the edit the [configuration](https://github.com/TeraLogics/TotalBriecall/wiki/Configuration)_
-
-![Create App](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/heroku-create.gif)
-
-_Note: Feel free to add any additional add-ons. We will cover this in more depth in the [Configuration Management Wiki](https://github.com/TeraLogics/TotalBriecall/wiki/Configuration-Management) and the [Continuous Monitoring Wiki](https://github.com/TeraLogics/TotalBriecall/wiki/Configuration-Management)_
-
-## Attach your app to [GitHub](https://github.com/TeraLogics/TotalBriecall/)
-
-1. From the daskboard view, click on 'Personal Apps' in the left hand menu
-
-1. Click on your application (ex 'total-briecall-example')
-
-1. Click the 'Deploy' menu link at the top
-
-1. Select 'GitHub - Connect to GitHub' from the options   
-_Note: If you do not have a [GitHub](https://github.com) account, select 'Sign up' from the top right hand side of the page that loads. Once complete with the sign up, navigate back to the Heroku 'Deploy' page and select 'Connect to GitHub' option._
-
-1. Click on the 'Connect to GitHub' button
-
-1. Select the organization 'TeraLogics'
-
-1. Type 'TotalBriecall' in the search box and click 'Search'
-
-1. Click the 'TeraLogics/TotalBriecall' option
-
-1. Click the 'Connect' button
-
-1. Scroll to the bottom of the page to the 'Manual deploy' section
-
-1. Ensure that the 'master' branch is selected, then click the 'Deploy Branch' button
-
-![Enabling GitHub and Deploying](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/heroku-github.gif)
 
 ## Enabling CI ([Continuous Integration](https://travis-ci.org/TeraLogics/TotalBriecall))
 
