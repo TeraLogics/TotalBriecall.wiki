@@ -4,7 +4,7 @@
 1. Scroll to the README section and click the 'Deploy to Heroku' button _Note: If you do not have a Heroku account you may need to create one at this point. See [Login / Create Account](https://github.com/TeraLogics/TotalBriecall/wiki/Installation-Instructions#login--create-account) for further instructions_.
 1. Fill in the App Name field (_This is optional_).
 1. Scroll down to the Config Variable section.
- 1. If you have a Facebook App ID enter it in the `FACEBOOK_APPID` field. If you do not have one, you can deploy the application and add your app id later. Your application will not have direct Facebook sharing integration until this is configured.
+ 1. If you have a Facebook App ID enter it in the `FACEBOOK_APPID` field. If you do not have one, you can deploy the application and add your app id later. Your application will not have direct Facebook sharing integration until this is configured. Follow the link for instructions on [Creating a Facebook Application Id](https://github.com/TeraLogics/TotalBriecall/wiki/Installation-Instructions#facebook-app-id).
  1. If you have an OpenFDA API key enter it into the `OPENFDA_APIKEY` field. If you do not have an OpenFDA API key, you can still deploy the application and add an API key later. This key is not required, but if it is supplied the OpenFDA API will allow more request per minute and total requests per day.
  1. If you have a [StatusPage.io](https://github.com/TeraLogics/TotalBriecall/wiki/Backend-Technologies#statuspageio-paid) status page, go ahead and enter the url in the `STATUS_PAGE_IO_URL` configuration variable. If you do not supply this, there will not be an externally available status page for your application. This integration is not required, but is a nicety for your users.
 1. Click the 'Deploy for Free' button.
@@ -14,40 +14,35 @@ To modify any additional configuration values see [Configuration Settings](https
 ## Login / Create Account
 
 1. Open a browser and navigate to [Heroku](https://id.heroku.com/login)
-
 1. Enter your 'Email address' and 'Password'  
 _Note: If you do not have a Heroku account, then select the Sign up option at the bottom and fill in the required fields_
-
 1. Click the 'Log In' button   
 _Note: You will need an active credit card associated with your account to save add-ons to the application. To do this, click your user name from the top of the left menu and select "Manage Account." On the page that loads, select "Billing" and follow the steps to add a credit card.  No charges to your card will result from this process. The card is required simply to proceed._
 
 ## Enabling CI ([Continuous Integration](https://travis-ci.org/TeraLogics/TotalBriecall))
 
+_Note: You must be an administrator of the GitHub repository in order to configure this feature._
+
 1. Click on 'Personal Apps' in the left hand menu
-
 1. Click on your application (ex 'total-briecall-example')
-
 1. Click the 'Deploy' menu link at the top
-
 1. Scroll down to the 'Automatic deploys' section
-
 1. Select the 'master' branch
-
 1. Select the 'Wait for CI to pass before deploy' check box, then click the 'Enable Automatic Deploys' button
 
 ![Enabling Continuous Integration](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/heroku-ci.gif)
 
-# Facebook App ID
+## Facebook App ID
 
-## Login / Create Account
+### Login / Create Account
 
 Log into or create an account on Facebook.
 
-## Access Developers' Page
+### Access Developers' Page
 
 Go to [Facebook's Developers page](https://developers.facebook.com). It will ask you to accept their user agreement. If you agree, continue.
 
-## Setup New Facebook App
+### Setup New Facebook App
 
 In the upper left hand corner, there should be a link for 'My Apps'. Click the button, then select 'Add a New App':
 ![New App](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/fbdev-new-app.jpg)
@@ -68,7 +63,7 @@ It will show you more information about their SDK, which you don't need. At the 
 
 Facebook will then show you some more integration information, which you also don't need. At the bottom under 'Next Steps' is a link to the app's [Developer Dashboard](https://developers.facebook.com/apps/).
 
-## Get App ID
+### Get App ID
 
 Go to your app's [Developer Dashboard](https://developers.facebook.com/apps/). At the top will be a window with 'App ID'. Use that ID in your Heroku configuration under the key 'FACEBOOK_APPID'.
 ![App Dashboard](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/fbdev-app-dash.jpg)
