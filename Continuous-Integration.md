@@ -26,15 +26,15 @@ Our custom `.travis.yml` file is configured to tell [Travis CI](https://travis-c
 * Our [Heroku](http://heroku.com) configuration
 * [Slack](https://slack.com/) configuration
 
-We provided our [Heroku](http://heroku.com) information so that once our build passed, test results could be passed on so an automated deployment decision could be made by [Heroku](http://heroku.com)  based on the passing score or our tests. As long as all of our unit tests pass, [Heroku](http://heroku.com) will go ahead and deploy our code to the live running instances.
+We provided our [Heroku](http://heroku.com) information so that once our build passed, test results could be passed on so an automated deployment decision could be made by [Heroku](http://heroku.com)  based on the passing score of our tests. As long as all of our unit tests pass, [Heroku](http://heroku.com) will go ahead and deploy our code to the live running instances.
 
 We also decided to integrate [Slack](https://slack.com/), which our team uses for communication, so that the team gets notified when a build passes or fails.
 
-Lastly, our build process also includes generation of a code coverage report, and submission of that report to [Coveralls](https://coveralls.io/). See below for more details.
+Lastly, our build process also includes generation of a code coverage report and submission of that report to [Coveralls](https://coveralls.io/). See below for more details.
 
 ### Results
 
-[Travis CI](https://travis-ci.org/) keeps track of our build history and provides views into the build process and the test results so we know exactly what tests, or build processes failed so we can take corrective action.
+[Travis CI](https://travis-ci.org/) keeps track of our build history and provides views into the build process and the test results so we know exactly what tests or build processes failed, so we can take corrective action.
 
 ![Travis CI Results](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/TravisCIResults.png)
 
@@ -58,18 +58,18 @@ It generates a file (`.lconv`) that is a global format for coverage results and 
 
 Much like [Travis CI](https://travis-ci.org/), [Coveralls](https://coveralls.io/) is an externally hosted code coverage tool that also integrates very well with open and private [GitHub](https://github.com) projects. It is not open source, but is open for public use. We use this tool not because it is necessary, but because it provides additional functionality to the coverage reports that [Istanbul](https://gotwarlost.github.io/istanbul/) provides.
 
-[Coveralls](https://coveralls.io/) provides a better web visualization of our coverage statistics, coverage history, and the ability to look at multiple repository branches for coverage (if reported). It provides overall coverage statistics for the entire project, and generates a badge image that shows our final code coverage for the project. This is tagged directly at the top of the [README.md](https://github.com/TeraLogics/TotalBriecall/blob/master/README.md)
+[Coveralls](https://coveralls.io/) provides a better web visualization of our coverage statistics, coverage history, and the ability to look at multiple repository branches for coverage (if reported). It provides overall coverage statistics for the entire project and generates a badge image that shows our final code coverage for the project. This is tagged directly at the top of the [README.md](https://github.com/TeraLogics/TotalBriecall/blob/master/README.md)
 
 [![Coverage Status](https://coveralls.io/repos/TeraLogics/TotalBriecall/badge.svg?branch=master)](https://coveralls.io/r/TeraLogics/TotalBriecall?branch=master)
 
-This is the second to last last part of our CI build process.  As long as all of our tests pass, and [Istanbul](https://gotwarlost.github.io/istanbul/) completes successfully, the results are posted to [Coveralls](https://coveralls.io/).
+This is the second to last part of our CI build process.  As long as all of our tests pass, and [Istanbul](https://gotwarlost.github.io/istanbul/) completes successfully, the results are posted to [Coveralls](https://coveralls.io/).
 
 ### [Code Climate](https://codeclimate.com/)
 
 **_Since this is a public repository, the results are also public and available at: https://codeclimate.com/github/TeraLogics/TotalBriecall_**
 
 
-[Code Climate](https://codeclimate.com/) is another add-on utility, which is not open source but is available for public use, that we use to generate a score of the overall health of the code. It takes into consideration the code coverage, language style, security issues, and overall quality of the code. It identifies known pitfalls in languages and security, and provides visibility into the places in the code base that contain potential issues. It also points out places where code is duplicated, could be simplified, is syntactically incorrect, or is just plain wrong. It tracks these items over time and creates a quality score for them on a file by file basis. This is tagged directly at the top of the [README.md](https://github.com/TeraLogics/TotalBriecall/blob/master/README.md)
+[Code Climate](https://codeclimate.com/) is another add-on utility (which is not open source but is available for public use) that we use to generate a score of the overall health of the code. It takes into consideration the code coverage, language style, security issues, and overall quality of the code. It identifies known pitfalls in languages and security, and provides visibility into the places in the code base that contain potential issues. It also points out places where code is duplicated, could be simplified, is syntactically incorrect, or is just plain wrong. It tracks these items over time and creates a quality score for them on a file by file basis. This is tagged directly at the top of the [README.md](https://github.com/TeraLogics/TotalBriecall/blob/master/README.md)
 
 [![Code Climate](https://codeclimate.com/github/TeraLogics/TotalBriecall/badges/gpa.svg)](https://codeclimate.com/github/TeraLogics/TotalBriecall)
 
