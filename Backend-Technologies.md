@@ -1,9 +1,3 @@
-## [Apidoc.js](http://apidocjs.com/ ) _(Open Source)_
-
-Apidoc.js is an API documentation framework that uses JSDoc standards to dynamically generate API documentation. We use this as a post build step to dynamically generate API documentation.
-
-http://apidocjs.com/
-
 ## [Bluebird](https://github.com/petkaantonov/bluebird) _(Open Source)_
 
 Bluebird is an A+ promises library. We use it to help create synchronous operations in a completely asynchronous environment.
@@ -28,6 +22,12 @@ Code Climate is a product that analyzes code in your repositories for security i
 
 https://codeclimate.com/
 
+## [Apidoc.js](http://apidocjs.com/ ) _(Open Source)_
+
+Apidoc.js is an API documentation framework that uses JSDoc standards to dynamically generate API documentation. This is ideally a post build step to dynamically generate API documentation; however, in this project the API documentation is baked into the repository. See [Backend Design Evolution](Backend-Design-Evolution) for more information.
+
+http://apidocjs.com/
+
 ## [David](https://david-dm.org/) _(Publicly Available)_
 
 David is a dependency manager. It keeps track of our Node.js dependencies and watches for newer versions. We use this to keep aware of updates to our dependencies so we can have the latest features and security updates.
@@ -48,7 +48,7 @@ https://www.heroku.com/
 
 ## [Mocha](http://mochajs.org/) _(Open Source)_
 
-Mocha is a feature-rich JavaScript test framework running on node.js and the browser, making asynchronous testing simple. We use this as a core of our unit testing framework.
+Mocha is a feature-rich JavaScript test framework running on node.js and the browser, making asynchronous testing simple. We use this as the core of our unit testing framework.
 
 http://mochajs.org/
 
