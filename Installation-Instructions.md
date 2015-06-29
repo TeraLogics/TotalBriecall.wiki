@@ -4,8 +4,8 @@
 1. Scroll to the README section and click the 'Deploy to Heroku' button _Note: If you do not have a Heroku account you may need to create one at this point. See [Login / Create Account](https://github.com/TeraLogics/TotalBriecall/wiki/Installation-Instructions#login--create-account) for further instructions_.
 1. Fill in the App Name field (_This is optional_).
 1. Scroll down to the Config Variable section.
- 1. If you have a Facebook App ID enter it in the `FACEBOOK_APPID` field. If you do not have one, you can deploy the application and add your app id later. Your application will not have direct Facebook sharing integration until this is configured. Follow the link for instructions on [Creating a Facebook Application Id](https://github.com/TeraLogics/TotalBriecall/wiki/Installation-Instructions#facebook-app-id).
- 1. If you have an OpenFDA API key enter it into the `OPENFDA_APIKEY` field. If you do not have an OpenFDA API key, you can still deploy the application and add an API key later. This key is not required, but if it is supplied the OpenFDA API will allow more request per minute and total requests per day. Follow the link for instructions on [Getting an OpenFDA API Key](https://github.com/TeraLogics/TotalBriecall/wiki/Installation-Instructions#open-fda-api-key).
+ 1. If you have a Facebook App ID enter it in the `FACEBOOK_APPID` field. If you do not have one, you can deploy the application and add your app id later. Your application will not have direct Facebook sharing integration until this is configured. Follow the link for instructions on [Creating a Facebook Application ID](https://github.com/TeraLogics/TotalBriecall/wiki/Installation-Instructions#creating-a-facebook-application-id).
+ 1. If you have an OpenFDA API key enter it into the `OPENFDA_APIKEY` field. If you do not have an OpenFDA API key, you can still deploy the application and add an API key later. This key is not required, but if it is supplied the OpenFDA API will allow more request per minute and total requests per day. Follow the link for instructions on [Getting an OpenFDA API Key](https://github.com/TeraLogics/TotalBriecall/wiki/Installation-Instructions#creating-an-open-fda-api-key).
  1. If you have a [StatusPage.io](https://github.com/TeraLogics/TotalBriecall/wiki/Backend-Technologies#statuspageio-paid) status page, go ahead and enter the url in the `STATUS_PAGE_IO_URL` configuration variable. If you do not supply this, there will not be an externally available status page for your application. This integration is not required, but is a nicety for your users.
 1. Click the 'Deploy for Free' button.
 
@@ -32,7 +32,7 @@ _Note: You must be an administrator of the GitHub repository in order to configu
 
 ![Enabling Continuous Integration](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/heroku-ci.gif)
 
-## Facebook App ID
+## Creating a Facebook Application ID
 
 ### Login / Create Account
 
@@ -68,7 +68,7 @@ Facebook will then show you some more integration information, which you also do
 Go to your app's [Developer Dashboard](https://developers.facebook.com/apps/). At the top will be a window with 'App ID'. Use that ID in your Heroku configuration under the key 'FACEBOOK_APPID'.
 ![App Dashboard](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/fbdev-app-dash.jpg)
 
-## Open FDA API Key
+## Creating an Open FDA API Key
 
 1. Visit https://open.fda.gov
 1. Click on the API Basics link
