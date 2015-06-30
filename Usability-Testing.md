@@ -48,6 +48,14 @@ Go to the dev instance of the Total Briecall application and complete the follow
  1. Share recall information for one product on Facebook or via email
  1. Perform actions 1 and 2 on your cell phone
 
+###Round 3
+
+Go to the dev instance of the Total Briecall application and complete the following scenarios:
+
+ 1. Find 2 active product recalls in VA that are classified as 'Warning'
+ 1. Find product information details for the recall, including description, ingredients, severity and manufacturer 
+ 1. Share recall information for one product via email
+
 ## Post-Testing Questions
 
 After completing the scenarios, test users provided feedback on their experience by answering the questions below:
@@ -60,9 +68,14 @@ After completing the scenarios, test users provided feedback on their experience
 
 ###Round 2
 
- 1. What improved about the application since Round 1 of testing`? 
+ 1. What improved about the application since Round 1 of testing? 
  1. Could you find what you were looking for?
  1. If you could still change one thing on the application, whether it is major or minor, what would it be? 
+
+###Round 3
+
+ 1. What improved about the application since Round 2 of testing? 
+ 1. What would you still want to see included in the application for a future sprint?
 
 ##Usability Testing Feedback
 
