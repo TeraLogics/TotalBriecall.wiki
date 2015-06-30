@@ -16,6 +16,8 @@ We use [Pingdom](https://www.pingdom.com/), [New Relic](http://newrelic.com/), a
 
 These tools integrate with [Heroku](http://www.heroku.com) and with the actual code to report issues to our devops team.
 
+Our status page can be found [here](http://status.totalbriecall.com).
+
 ## [New Relic](http://newrelic.com/)
 This tool monitors the internals of our application providing in-depth analysis of our NodeJS processes for all of our applications and provides a dashboard to monitor key metrics.
 
