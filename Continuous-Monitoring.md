@@ -75,6 +75,8 @@ All of these metrics are more fine grained detail about the internals of our app
 
 All of these are internal tools which allow our operations teams to quickly respond to issues occurring within our site, however the user is ultimately affected by all of this, and based on the type of issue doesn't have any view into the issues, or the status of them. To remedy this we are using [StatusPage.io](https://www.statuspage.io/). [StatusPage.io](https://www.statuspage.io/) is an external source that can provide an error page to our users even when our services are down. We can report incidents to [StatusPage.io](https://www.statuspage.io/) so that when a user gets the status page, they can see a custom message about the ongoing issue, any status updates, and estimated time to resolve the issue.  [StatusPage.io](https://www.statuspage.io/) integrates with both [Pingdom](https://www.pingdom.com/) and [New Relic](http://newrelic.com/), so we can provide custom reports on our status page which gives user's a small view into some of the performance our system is maintaining. This service also allows users to subscribe to issue updates so they will be notified as soon as services are restored and issues are resolved.
 
+Our status page can be found [here](http://status.totalbriecall.com).
+
 ![Status Page](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/StatusPage.png)
 
 All of these utilities come together to ensure that our teams have a detailed view into our systems and continually monitor our services to provide the best user experience possible.
