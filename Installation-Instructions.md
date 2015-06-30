@@ -59,7 +59,7 @@ you want to attach this as a test app to, select no for the first option. For ca
 
     ![New App Dialog](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/fbdev-newapp-dialog.jpg)
 
-1. It will show you more information about their SDK, which you don't need. At the bottom of the page should be a box for the URL you will be using with the app. Our main app uses 'total-briecall.herokuapp.com'. Enter whatever URL your app will be using. It is important to match the URL correctly. Once entered, hit 'Next'.
+1. It will show you more information about their SDK, which you don't need. At the bottom of the page should be a box for the URL you will be using with the app. Our main app uses 'totalbriecall.com'. Enter whatever URL your app will be using. It is important to match the URL correctly. Once entered, hit 'Next'.
 
     ![New App Dialog](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/fbdev-app-url.jpg)
 

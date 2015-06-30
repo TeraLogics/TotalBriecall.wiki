@@ -64,7 +64,7 @@ Our team is composed of: the **Agile Delivery Team**, responsible for the manage
 
 [Application Prerequisites](https://github.com/TeraLogics/TotalBriecall/wiki/Application-Prerequisites)
 
-<a href="http://total-briecall.herokuapp.com/" target="_blank">Launch Total Briecall</a>
+<a href="https://totalbriecall.com/" target="_blank">Launch Total Briecall</a>
 
 ## License
 
