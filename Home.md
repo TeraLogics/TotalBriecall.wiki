@@ -1,6 +1,8 @@
 # Welcome to the Total Briecall Wiki!
 Contained in these pages is a detailed overview of our Agile development processes, our toolset and our design strategies.
 
+We made a best effort attempt to validate open source and freely available code used for this project.  If you believe a licensing error exists, please contact us at info@teralogics.com.
+
 ## Our Team
 Our team is composed of: the **Agile Delivery Team**, responsible for the management, design, implementation and deployment of the application; and, the **User Feedback Group**, responsible for providing user-experience input on the deliverables from each iteration. Our team uses several **Tools** to facilitate our processes and enhance communication.
 
