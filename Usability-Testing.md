@@ -126,10 +126,18 @@ The team conducted a second round of usability testing with end users prior to t
 The team conducted a final round of usability testing with end users to collect feedback. Team captured the final feedback from end users in Trello.
 
 ##### What improved since Round 2 testing?
-- XXX
+- Header on the page and map look great; flows better
+- Search filter and categories has also improved; easy to use
+- Sort by severity buttons works much better
+- Including an explanation in the tour helped provide immediate understanding of how to use
+
 
 ##### What did users still want to change or improve for a future sprint?
-- XXX
+- Sharing across different social media platforms (Facebook, Twitter, etc.)
+- Recalls organized by date, most recent at the top
+- Active map rather than the static graphic that users could scroll out from to select a different state rather than having to go through the menu
+- Search on keywords in the description of the recall cards would be nice
+
 
 ![Prototype Iteration 3](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/Working Prototype Iteration 3.png)
 
