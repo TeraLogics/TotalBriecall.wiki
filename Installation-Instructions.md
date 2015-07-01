@@ -37,7 +37,21 @@ _**NOTE**: You must be an administrator of the GitHub repository in order to con
 
 ![Enabling Continuous Integration](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/heroku-ci.gif)
 
-## Creating a Facebook Application ID
+## Creating an Open FDA API Key (Optional)
+
+1. Visit https://open.fda.gov
+1. Click on the API Basics link
+1. Scroll down to the 'Your API Key' section
+1. Enter you email address
+1. Click the 'Get API Key' button
+1. Copy the API key and put it in the application's configuration variable named `OPENFDA_KEY`
+
+![OpenFDA API Key](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/openfda-api-key.gif)
+
+
+## Creating a Facebook Application ID (Optional)
+
+Facebook integration was not completed for production due to the waiting period necessary by Facebook to approve sharing.  Although the feature was usable by our team in the development environment, we choose not make it required for anyone else deploying our code, and did not enable it on [https://www.totalbriecall.com](https://www.totalbriecall.com)
 
 1. Log into or create an account on Facebook.
 1. Go to [Facebook's Developers page](https://developers.facebook.com). It will ask you to accept their user agreement. If you agree, continue.
@@ -67,14 +81,3 @@ you want to attach this as a test app to, select no for the first option. For ca
 1. Go to your app's [Developer Dashboard](https://developers.facebook.com/apps/). At the top will be a window with 'App ID'. Use that ID in your Heroku configuration under the key 'FACEBOOK_APPID'.
 
     ![App Dashboard](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/fbdev-app-dash.jpg)
-
-## Creating an Open FDA API Key
-
-1. Visit https://open.fda.gov
-1. Click on the API Basics link
-1. Scroll down to the 'Your API Key' section
-1. Enter you email address
-1. Click the 'Get API Key' button
-1. Copy the API key and put it in the application's configuration variable named `OPENFDA_KEY`
-
-![OpenFDA API Key](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/openfda-api-key.gif)
