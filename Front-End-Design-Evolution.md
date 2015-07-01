@@ -20,4 +20,7 @@
 
 ## Final Frontend Design
 
-# **** TBC ****
+![Final UI](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/frontend-evolution-final-main.png)
+
+![Final UI](https://raw.githubusercontent.com/wiki/TeraLogics/TotalBriecall/images/frontend-evolution-final-detail.png)
+
