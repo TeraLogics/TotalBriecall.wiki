@@ -1,3 +1,7 @@
+
+#** This wiki is out-of date and no longer maintained after the BPA Questions & Answers mandated that all documentation reside in a single git repo.  The git history of this repo servces as evidence that our team wrote documentation throughout our 3 sprints. **
+
+
 # Welcome to the Total Briecall Wiki!
 Contained in these pages is a detailed overview of our Agile development processes, our toolset and our design strategies.
 
