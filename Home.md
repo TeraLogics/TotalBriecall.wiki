@@ -54,13 +54,11 @@ Our team is composed of: the **Agile Delivery Team**, responsible for the manage
 
 [Continuous Monitoring](https://github.com/TeraLogics/TotalBriecall/wiki/Continuous-Monitoring)
 
-## Installation
+## Prototype
 
 [Installation Instructions](https://github.com/TeraLogics/TotalBriecall/wiki/Installation-Instructions)
 
-## Prototype
-
-[Application Prerequisites](https://github.com/TeraLogics/TotalBriecall/wiki/Application-Prerequisites)
+[Configuration](https://github.com/TeraLogics/TotalBriecall/wiki/Configuration)
 
 <a href="https://www.totalbriecall.com/" target="_blank">Launch Total Briecall</a>
 

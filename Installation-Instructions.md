@@ -1,5 +1,17 @@
 # Overview
 
+## Browsers
+
+This application has been tested with the latest versions of Chrome, Firefox, IE11, Mobile Safari and Mobile Chrome.  It uses modern technologies that may not be supported by older browsers.  
+
+## Deployment Configurations
+
+This application utilizes a number of external APIs to provide users with a robust and modern experience.  Although none of the APIs are required, and the site will attempt to gracefully handle the lack of them, the application works best when they are configured correctly.
+
+See [Configurations](https://github.com/TeraLogics/TotalBriecall/wiki/Configuration)
+
+## Heroku 
+
 We wanted to make deployment as easy as possible and we actually tried a few different things. Heroku provides a simple url that configures the application for you based on what the application requires.  We chose to put this on the GitHub page for ease of access. Clicking the button provides a simple one step deployment. The following instruction will walk you through exactly what you need to do to deploy this application as well as link you to any additional walkthroughs on how to configure advanced options.
 
 # Step-By-Step Deployment Instructions for [Total Briecall](https://www.totalbriecall.com)
