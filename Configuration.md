@@ -1,13 +1,12 @@
 # *Configuration Settings*
 
-* `FACEBOOK_APPID` - The app ID for the desired Facebook app.
 * `MONGOLAB_URI` - The url to the mongo DB instance.
 * `NEW_RELIC_LICENSE_KEY` - The license key for New Relic.
 * `NODE_ENV` - The environment. (**default** = ``"production"``)
 * `PORT` - The port to listen on. (**default** = `5000`)
 * `SECRET` - The secret to use for encryption. (**default** = `foobarbaz`)
 * `SESSIONLENGTH` - The session length in milliseconds. (**default** = `3600000`)
-* `OPENFDA_KEY` - The OpenFDA API key.
+* `OPENFDA_KEY` - The OpenFDA API key, not required
 
 # Editing the configuration
 
